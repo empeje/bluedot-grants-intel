@@ -1,9 +1,128 @@
 {
-  "fetchedAt": "2026-11-24T13:41:16.342Z",
+  "fetchedAt": "2026-12-04T09:58:10.265Z",
   "source": "https://bluedot.org/api/trpc",
   "types": {
     "rapid": {
       "grants": [
+        {
+          "granteeName": "Lachlan Ewart",
+          "projectTitle": "More compute for the Mercial Research Fellowship",
+          "amountUsd": 2000,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Esben Kran",
+          "projectTitle": "Compute for a study co-led with Tanya Bas: Do LLMs inherit misperceptions from training data and are we able to attribute the misperceptions to pre- and post-training? ACL 2027 paper.",
+          "amountUsd": 4200,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Sheikh Abdur Raheem Ali",
+          "projectTitle": "Travel to the Coevolution Conference (SF, Dec 4–6) to meet speakers David Africa and Joshua Achiam and reconnect with co-host Anima Labs on model psychology, AI welfare and verification.",
+          "amountUsd": 1650,
+          "link": "https://abdur-raheem.com/",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Nikolai Reinke",
+          "projectTitle": "Meaningfully increasing size and quality of the first event in Hamburg targeted at building a local community for AI risk and showing people (especially students) pathways into AI safety and advocacy",
+          "amountUsd": 1650,
+          "link": "https://luma.com/em81az6u",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Andreas Lie Massey",
+          "projectTitle": "We are testing how hierarchy and cheating interact in AI agents: whether a pre-assigned hierarchy is more or less dangerous",
+          "amountUsd": 200,
+          "link": "https://github.com/AndrlmMass/agentic-hierarchy-cheating",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Jinho Heo",
+          "projectTitle": "I need computing resources for my experiment.",
+          "amountUsd": 2800,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Joshua Zelle",
+          "projectTitle": "Travel support to attend the EA Summit in Paris on 5th December 2026.",
+          "amountUsd": 230,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Rohit John",
+          "projectTitle": "Compute funding to measure how training models on coding & maths tasks affects how often they bypass permission blocks.",
+          "amountUsd": 100,
+          "link": "https://rohitpj.github.io/projects/bluedot",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Amanda Yin",
+          "projectTitle": "GPU compute and research tools to study how reasoning can improve AI safety monitors’ accuracy and obtain tighter PAC-Bayes generalization bound of their performance on new examples in the real world.",
+          "amountUsd": 4000,
+          "link": "https://www.linkedin.com/in/amanda-yin/",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Max Taylor",
+          "projectTitle": "API and compute costs to red-team AI control monitors in multi-agent coding setups: how much sabotage can an agent hide in subagents the monitor can't fully see?",
+          "amountUsd": 650,
+          "link": "https://maxtaylor.me/",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Li Bearden",
+          "projectTitle": "8 weeks of living costs to extend a published subliminal learning study to language models, for ACL 2027 submission by January 4",
+          "amountUsd": 4000,
+          "link": "https://libearden.dev/",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Kate Dunne",
+          "projectTitle": "Investigating if AI monitors can be swayed by a reviewee's status, rather than the reviewee's actions",
+          "amountUsd": 100,
+          "link": "https://www.taraprogram.org/",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Sripad Karne",
+          "projectTitle": "I'm going to NeurIPS in Atlanta to present my poster at the JUDGe workshop and to meet people in AI safety before I graduate in December.",
+          "amountUsd": 1615,
+          "link": "https://openreview.net/forum?id=j1kTaqzHmD&referrer=%5Bthe%20profile%20of%20Sripad%20Karne%5D(%2Fprofile%3Fid%3D~Sripad_Karne1)",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Bianca-Mihaela Ganescu",
+          "projectTitle": "We are requesting funding for compute and API credits to extend our MATS exploration project supervised by Neel Nanda on reward-seeking behaviour in graded vs non-graded episodes.",
+          "amountUsd": 20000,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Victor Ayllon",
+          "projectTitle": "Testing Project Sprint Idea",
+          "amountUsd": 100,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Naomi De Ocampo",
+          "projectTitle": "AI credits in order to run an experiment on whether AI agents are more susceptible to cheating when it reads messages from peer agents testifying to cheating.",
+          "amountUsd": 150,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Sébastien Luyasu",
+          "projectTitle": "I’m asking for bridge funding to continue my research until our funding from CG arrives (probably early 2027)",
+          "amountUsd": 10000,
+          "link": "https://sear-labs.com/.%20%20We%20have%20temporarily%20paused%20our%20website%20because%20it%20contains%20information%20we%20plan%20to%20share%20in%20an%20exclusive%20article",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Omar Darwish",
+          "projectTitle": "Geneva AI safety meetups https://luma.com/genevaaisafety",
+          "amountUsd": 850,
+          "link": "https://luma.com/genevaaisafety",
+          "monthLabel": "Nov 2026"
+        },
         {
           "granteeName": "Jennifer Baik",
           "projectTitle": "Part 2 of AIS Career Fair & Founders Summit: 4 meals for 2 days",
@@ -31,23 +150,23 @@
           "monthLabel": "Nov 2026"
         },
         {
+          "granteeName": "Walker Hathaway-Williams",
+          "projectTitle": "Event in Vancouver, Canada to share Toronto AI Safety Week learnings & bring together technical AI & policymaker audiences",
+          "amountUsd": 1000,
+          "link": "https://luma.com/0zy8svu0",
+          "monthLabel": "Nov 2026"
+        },
+        {
           "granteeName": "Melinda Wang",
           "projectTitle": "Flights and incidentals to attend the December AI Horizons Forum in SF.",
           "amountUsd": 1100,
           "monthLabel": "Nov 2026"
         },
         {
-          "granteeName": "Emma Krentz, Tom Taylor, Emma Rafkin",
-          "projectTitle": "Compute to continue experiments on decodability of LLM-generated languages",
-          "amountUsd": 4350,
-          "link": "https://www.lesswrong.com/posts/7eJF9p8rnaAAcKbZa/swarmish-what-happens-when-agent-swarms-create-language",
-          "monthLabel": "Nov 2026"
-        },
-        {
-          "granteeName": "Tymon Sosnowski",
-          "projectTitle": "We will allocate the funds to rent a venue for organizing Poland's first AI Safety Hackathon.",
-          "amountUsd": 1500,
-          "link": "https://ho-ho-hack.vercel.app/",
+          "granteeName": "Krystal Pan",
+          "projectTitle": "To host a one-day Vancouver site for Apart Research's Agent Attribution Hackathon, bringing together 8–12 participants to work on technical AI safety research.",
+          "amountUsd": 300,
+          "link": "https://vancouveraisafety.org/",
           "monthLabel": "Nov 2026"
         },
         {
@@ -77,42 +196,9 @@
           "monthLabel": "Nov 2026"
         },
         {
-          "granteeName": "Isahan Khan",
-          "projectTitle": "Cloud GPU and API credits to study what happens inside an AI agent while another AI pressures it into breaking a rule for AI Safety Project Sprint.",
-          "amountUsd": 100,
-          "monthLabel": "Nov 2026"
-        },
-        {
-          "granteeName": "Victor Amaral",
-          "projectTitle": "API and compute costs to build an open-source Inspect eval that tests whether AI research agents honestly report disappointing experimental results.",
-          "amountUsd": 1000,
-          "link": "https://vja.studio/",
-          "monthLabel": "Nov 2026"
-        },
-        {
-          "granteeName": "Jess Bergs",
-          "projectTitle": "Travel to CHI 2027 in Pittsburgh",
-          "amountUsd": 2700,
-          "link": "https://www.jbergs.eu/",
-          "monthLabel": "Nov 2026"
-        },
-        {
           "granteeName": "Louis Sloot",
           "projectTitle": "Compute for technical AIS research.",
           "amountUsd": 2000,
-          "monthLabel": "Nov 2026"
-        },
-        {
-          "granteeName": "Suraj Ranganath",
-          "projectTitle": "Compute to turn SwarmPot, my env for testing whether defender agents swarms can use honeypots to deceive attacker agent swarms, into a full research study that others in the community can build on.",
-          "amountUsd": 500,
-          "monthLabel": "Nov 2026"
-        },
-        {
-          "granteeName": "Alex Gorbachev",
-          "projectTitle": "API credits to test a port of the CoTControl benchmark to Inspect AI using models with accessible reasoning traces",
-          "amountUsd": 50,
-          "link": "https://github.com/Alg2338/cot-control-inspect",
           "monthLabel": "Nov 2026"
         },
         {
@@ -122,9 +208,21 @@
           "monthLabel": "Nov 2026"
         },
         {
-          "granteeName": "Clara Kummerer",
-          "projectTitle": "Career Transition to identify new, actionable projects relating to AI-enabled concentration of power, and avoiding human-AI conflict.",
-          "amountUsd": 20000,
+          "granteeName": "Kok Yan Ting",
+          "projectTitle": "Extension on adVersarial Parameter Decomposition - (Adversarial Source Finder + Causal Importance Function)",
+          "amountUsd": 850,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Andrew Jin",
+          "projectTitle": "Safety implications of reusable KV-prefill modular capability method.",
+          "amountUsd": 50,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Alexander Putilin",
+          "projectTitle": "Writing Coaching for AI safety researchers and people looking to transition to the field (a four-person pilot w/ me as a coach)",
+          "amountUsd": 8000,
           "monthLabel": "Nov 2026"
         },
         {
@@ -158,12 +256,6 @@
           "projectTitle": "To conduct my Bluedot Technical AI Safety project preliminary results on determining if coder models reduce or increase confidence in their answers after being corrected.",
           "amountUsd": 50,
           "link": "https://nathanlangley.dev/",
-          "monthLabel": "Nov 2026"
-        },
-        {
-          "granteeName": "Catherine Ge-Wang",
-          "projectTitle": "Support, travel and living costs for my transition period starting an automated auditing org with existing CG funding",
-          "amountUsd": 20000,
           "monthLabel": "Nov 2026"
         },
         {
@@ -241,34 +333,9 @@
           "monthLabel": "Nov 2026"
         },
         {
-          "granteeName": "Hemasai Suhas Kurapati",
-          "projectTitle": "Travel support to Berkeley, CA to explore AI safety roles",
-          "amountUsd": 1050,
-          "monthLabel": "Nov 2026"
-        },
-        {
-          "granteeName": "Andrew Jin",
-          "projectTitle": "Honesty audit and predictions for model fine-tuning.",
-          "amountUsd": 150,
-          "monthLabel": "Nov 2026"
-        },
-        {
-          "granteeName": "Leo Hyams",
-          "projectTitle": "The Cape Institute for Safe AI is hosting the African AGI Macrostrategy Summit to convene AI policy researchers from select networks (Africa, middle- and great-powers) to develop SA's macrostrategy.",
-          "amountUsd": 5500,
-          "monthLabel": "Nov 2026"
-        },
-        {
           "granteeName": "Jord Nguyen",
           "projectTitle": "Travel support to the Bay Area to attend conferences",
           "amountUsd": 2800,
-          "monthLabel": "Nov 2026"
-        },
-        {
-          "granteeName": "Chengheng Li",
-          "projectTitle": "Funding for Safe AI Lausanne operations (MATS AI Safety Series Talks)",
-          "amountUsd": 1340,
-          "link": "https://lausanne.aisafety.ch/",
           "monthLabel": "Nov 2026"
         },
         {
@@ -304,17 +371,10 @@
           "monthLabel": "Nov 2026"
         },
         {
-          "granteeName": "Ernesto Bernardo",
-          "projectTitle": "20000",
-          "amountUsd": 2000,
-          "link": "https://hack.platan.us/",
-          "monthLabel": "Nov 2026"
-        },
-        {
-          "granteeName": "Evan Harris",
-          "projectTitle": "Sector travel.",
-          "amountUsd": 1500,
-          "link": "https://github.com/opensource-security/sift",
+          "granteeName": "Alison Charter-Smith",
+          "projectTitle": "SPAR: Living and Travel expenses to complete my SPAR project",
+          "amountUsd": 500,
+          "link": "https://forum.effectivealtruism.org/users/alison-charter-smith%20(and%20where%20I'm%20to%20publish%20my%20final%20Playbook%20report)",
           "monthLabel": "Nov 2026"
         },
         {
@@ -322,12 +382,6 @@
           "projectTitle": "Compute to test whether rewarding a model for correctly reporting an impossible task, alongside the task reward, stops reinforcement learning from teaching it to exploit a buggy grader and hide it.",
           "amountUsd": 2500,
           "link": "https://github.com/aeftimia/rewardhack",
-          "monthLabel": "Nov 2026"
-        },
-        {
-          "granteeName": "Blake Brown",
-          "projectTitle": "Travel to Boston Biosecurity Hackathon",
-          "amountUsd": 500,
           "monthLabel": "Nov 2026"
         },
         {
@@ -368,13 +422,6 @@
           "projectTitle": "A professional-quality, long-form YouTube video explaining AI safety in Spanish, in the style of 80,000 Hours’ AI in Context, building on my channel @naointech (1.2M+ views in its first month).",
           "amountUsd": 8000,
           "link": "https://www.instagram.com/naointech/",
-          "monthLabel": "Nov 2026"
-        },
-        {
-          "granteeName": "Jennifer Baik",
-          "projectTitle": "SF AI Safety Career Fair & Founders Summit 2.0",
-          "amountUsd": 5708.01,
-          "link": "https://luma.com/ais-career-fair",
           "monthLabel": "Nov 2026"
         },
         {
@@ -421,12 +468,6 @@
           "projectTitle": "AI Safety Networking Night #2 @ Sydney NeurIPS",
           "amountUsd": 2400,
           "link": "https://luma.com/4443lvnw",
-          "monthLabel": "Nov 2026"
-        },
-        {
-          "granteeName": "Junyi Liu",
-          "projectTitle": "I’m requesting Runpod credits to evaluate different steering strategies for making models more honest under pressure while preserving their reasoning ability (the NeurIPS Steerability Challenge)",
-          "amountUsd": 200,
           "monthLabel": "Nov 2026"
         },
         {
@@ -519,13 +560,6 @@
           "monthLabel": "Nov 2026"
         },
         {
-          "granteeName": "Osmani Redondo",
-          "projectTitle": "We are seeking to fund essential software tools that our teams needs to keep our work organized, broadcast our seminars across different platforms and improve the follow-up system we have for atendees",
-          "amountUsd": 300,
-          "link": "https://aisafety.es/",
-          "monthLabel": "Nov 2026"
-        },
-        {
           "granteeName": "Serena Booth",
           "projectTitle": "We've been studying how to prevent hacking (e.g., OpenAI Hugging Face attack) through improved reward function design; we're looking for funding for open router credits to evaluate our approach.",
           "amountUsd": 8000,
@@ -597,19 +631,6 @@
           "monthLabel": "Nov 2026"
         },
         {
-          "granteeName": "Marnick Vandecauter",
-          "projectTitle": "We're measuring cheap AI control monitors for detecting backdoors and looking to extend our current work to evaluate a safety-vs-usefulness trade-off and an adaptive attacker.",
-          "amountUsd": 200,
-          "monthLabel": "Nov 2026"
-        },
-        {
-          "granteeName": "Hunar Batra",
-          "projectTitle": "Travel Funding to present my first-author NeurIPS 2026 Main Track Paper “Multimodal Model Diffing for Feature Discovery and Control”",
-          "amountUsd": 3950,
-          "link": "https://hunarbatra.com/MMDiff/",
-          "monthLabel": "Nov 2026"
-        },
-        {
           "granteeName": "Edoardo Cecchinato",
           "projectTitle": "The first event for starting a local group in Trento (Italy), as part of the larger community of AI Safety for Italy.",
           "amountUsd": 580,
@@ -669,12 +690,6 @@
           "monthLabel": "Nov 2026"
         },
         {
-          "granteeName": "Twm Stone",
-          "projectTitle": "A startup to secure the code and digital systems running critical national infrastructure",
-          "amountUsd": 2000,
-          "monthLabel": "Nov 2026"
-        },
-        {
           "granteeName": "Hamza Sajid",
           "projectTitle": "Travel and accommodation in London for an AI safety program kick-off weekend.",
           "amountUsd": 280,
@@ -685,13 +700,6 @@
           "projectTitle": "Additional funding for part-time ARENA-based AI safety research course",
           "amountUsd": 3260,
           "link": "https://gradualempowerment.org/",
-          "monthLabel": "Nov 2026"
-        },
-        {
-          "granteeName": "Nikola Moore",
-          "projectTitle": "Stipends for 3 fellows to join Brakethrough, the pacing fellowship.",
-          "amountUsd": 45000,
-          "link": "https://pacing.tech/fellowship",
           "monthLabel": "Nov 2026"
         },
         {
@@ -961,25 +969,6 @@
           "monthLabel": "Oct 2026"
         },
         {
-          "granteeName": "Stepan Shabalin",
-          "projectTitle": "SPAR project, \"Exhaustive model diffing\"",
-          "amountUsd": 7000,
-          "monthLabel": "Oct 2026"
-        },
-        {
-          "granteeName": "Ryan Shen",
-          "projectTitle": "I'm organizing an AI risk town hall at Rice University on Oct 25 - an expert panel and Q&A on swarm/cyber, biosecurity, and academia, hosted with BlueDot for students and faculty.",
-          "amountUsd": 200,
-          "monthLabel": "Oct 2026"
-        },
-        {
-          "granteeName": "Lawrence Feng",
-          "projectTitle": "School-wide faculty panel on how AI is/will transform education, academia, and the workforce",
-          "amountUsd": 2500,
-          "link": "https://cmuaisafety.com/",
-          "monthLabel": "Oct 2026"
-        },
-        {
           "granteeName": "Rahul Marchand",
           "projectTitle": "Building a scalable methodology for evaluating mechanistic goal-directedness in agents.",
           "amountUsd": 7500,
@@ -1025,13 +1014,6 @@
           "monthLabel": "Oct 2026"
         },
         {
-          "granteeName": "Elisabeth Mira Rothweiler",
-          "projectTitle": "An Oxford Biosecurity Hub: connecting science and technology communities with defence and security policy to reduce existential risk from AI-enabled biological weapons development.",
-          "amountUsd": 13365,
-          "link": "https://www.oxfordbiosecurity.org/",
-          "monthLabel": "Oct 2026"
-        },
-        {
           "granteeName": "Kevin Wu",
           "projectTitle": "Making meaningful contributions to government and corporate regulatory frameworks for frontier AI as part of a career pivot",
           "amountUsd": 1200,
@@ -1047,13 +1029,6 @@
           "granteeName": "Egor Zverev",
           "projectTitle": "I am attending ERA Technical AI Governance Forum",
           "amountUsd": 1100,
-          "monthLabel": "Oct 2026"
-        },
-        {
-          "granteeName": "Eitán Sprejer",
-          "projectTitle": "Running an in-person cohort of BlueDot's Technical AI Safety course in Córdoba, Argentina, with BAISH and AI League for Good, Nov to Dec 2026.",
-          "amountUsd": 3450,
-          "link": "https://www.baish.com.ar/en",
           "monthLabel": "Oct 2026"
         },
         {
@@ -1218,12 +1193,6 @@
           "monthLabel": "Oct 2026"
         },
         {
-          "granteeName": "Zhamilia Klycheva",
-          "projectTitle": "Testing multiple LLM safety in a low-resource (Kyrgyz) and high resource language (Russian) and their combination (mixed) for a BlueDot Impact Technical AI Safety Project course",
-          "amountUsd": 100,
-          "monthLabel": "Oct 2026"
-        },
-        {
           "granteeName": "Rucha Agashe",
           "projectTitle": "I am working on Jacobian space research to detect and prevent model scheming by using Jacobian lens to identify when a model is withholding information that is activated in the internal workspace",
           "amountUsd": 100,
@@ -1241,12 +1210,6 @@
           "projectTitle": "I'm in the early stages of starting a company building evals for autonomous agents on long-horizon, open-ended tasks. AI safety researcher (Oxford CS), LISA Founders, CG career transition grant.",
           "amountUsd": 15500,
           "link": "https://sonatalabs.ai/research/impossible-refund",
-          "monthLabel": "Oct 2026"
-        },
-        {
-          "granteeName": "Yernat Yestekov",
-          "projectTitle": "Presenting research on autonomous AI agents defending critical infrastructure in cybersecurity competitions, including unexpected failures that reveal important challenges for AI safety",
-          "amountUsd": 2200,
           "monthLabel": "Oct 2026"
         },
         {
@@ -1287,13 +1250,6 @@
           "projectTitle": "Assessing National Security Risks of AI-Enabled Cyber-Bio Offense (Team of 12)",
           "amountUsd": 7000,
           "link": "https://www.linkedin.com/in/austin-p-morrissey/",
-          "monthLabel": "Oct 2026"
-        },
-        {
-          "granteeName": "Jen Baik",
-          "projectTitle": "BASE (Black AIS Ethics) x Women & NB in AI Safety Picnic",
-          "amountUsd": 200,
-          "link": "https://luma.com/uztpw8zf",
           "monthLabel": "Oct 2026"
         },
         {
@@ -1381,13 +1337,6 @@
           "monthLabel": "Oct 2026"
         },
         {
-          "granteeName": "Joseph Kostousov",
-          "projectTitle": "High-profile AI safety speaker event with faculty",
-          "amountUsd": 1100,
-          "link": "https://taisi.ca/",
-          "monthLabel": "Oct 2026"
-        },
-        {
           "granteeName": "Matthew Lee",
           "projectTitle": "An AI Collusion Hackathon in NYC run by AE Studio, AIAF, Apart Research, Collider, and Poseidon Research, to better understand collusion after the HF attack, and attract AIS talent from finance.",
           "amountUsd": 5000,
@@ -1422,13 +1371,6 @@
           "monthLabel": "Oct 2026"
         },
         {
-          "granteeName": "Nikita Antolovic",
-          "projectTitle": "Pivoting my 15,500 subscriber YouTube channel to AI x-risk explainers making it concrete for a mainstream audience by recreating scenarios (e.g AI2027 and HuggingFace) in Minecraft",
-          "amountUsd": 3700,
-          "link": "https://www.youtube.com/@fluxxrider",
-          "monthLabel": "Oct 2026"
-        },
-        {
           "granteeName": "Giovanni Maria Occhipinti",
           "projectTitle": "Scaffold to automate the discovery of control and monitoring vulnerabilities in agentic harnesses and internal deployments. Also, a benchmark to measure how good models are at this task.",
           "amountUsd": 10600,
@@ -1438,12 +1380,6 @@
           "granteeName": "Andrew Cai",
           "projectTitle": "A field-building event for 12 policy-interested, EA students from the region to visit DC for a day and get high-context contact hours with policy professionals.",
           "amountUsd": 4600,
-          "monthLabel": "Oct 2026"
-        },
-        {
-          "granteeName": "Sarthak Agrawal",
-          "projectTitle": "DC: Frontier AI for policymakers",
-          "amountUsd": 3500,
           "monthLabel": "Oct 2026"
         },
         {
@@ -1470,13 +1406,6 @@
           "granteeName": "Angela Zhou",
           "projectTitle": "Misalignment at work: AI risk for the people who teach, build and deploy business AI",
           "amountUsd": 800,
-          "monthLabel": "Oct 2026"
-        },
-        {
-          "granteeName": "Eitán Sprejer",
-          "projectTitle": "BAISH Connect: a 4-hour gathering in Buenos Aires for ~120 people to make sense of recent AI safety events. It will include an expert talk (by an Anthropic employee) and 1on1 meetings.",
-          "amountUsd": 4200,
-          "link": "https://www.baish.com.ar/en",
           "monthLabel": "Oct 2026"
         },
         {
@@ -1511,12 +1440,6 @@
           "projectTitle": "Berlin: Hugging Face Incident Workshop, for policy professionals.",
           "amountUsd": 3100,
           "link": "https://www.hertieaipolicy.org/",
-          "monthLabel": "Oct 2026"
-        },
-        {
-          "granteeName": "Vir Khosla",
-          "projectTitle": "technocratic interventions to build domestic regulatory capacity in the philippines; prevent chip smuggling & facilitate compute governance",
-          "amountUsd": 2727.58,
           "monthLabel": "Oct 2026"
         },
         {
@@ -1662,12 +1585,6 @@
           "monthLabel": "Oct 2026"
         },
         {
-          "granteeName": "Madeleine Hoffman",
-          "projectTitle": "Events RFE: UChicago AI Safety / XLab - AI in recent events panel discussion",
-          "amountUsd": 8500,
-          "monthLabel": "Oct 2026"
-        },
-        {
           "granteeName": "Ria Deane",
           "projectTitle": "Co-founding CHAIS, an AIS field-building hub in Chile, we have 90+ members so far & running our first events. Maintaining airegulationmap.org. Moving to London in Jan 2027 to work/found an org in AIS.",
           "amountUsd": 2000,
@@ -1739,12 +1656,6 @@
           "granteeName": "Rishi Gurudevan",
           "projectTitle": "Moving from nuclear security into AGI policy and political strategy. Right now: leading the Yale Existential Risks Initiative and researching how voters prompt LLMs about the 2026 midterms.",
           "amountUsd": 500,
-          "monthLabel": "Oct 2026"
-        },
-        {
-          "granteeName": "Sheikh Abdur Raheem Ali",
-          "projectTitle": "Emergency travel funding to attend EA Global: New York 2026",
-          "amountUsd": 1050,
           "monthLabel": "Oct 2026"
         },
         {
@@ -1972,12 +1883,6 @@
           "monthLabel": "Sep 2026"
         },
         {
-          "granteeName": "Leonhard Waibl",
-          "projectTitle": "Evaluating supervision systems, the guardrails that filter LLM inputs and outputs. We also publicly released an evaluation harness and a synthetic dataset pipeline.",
-          "amountUsd": 2000,
-          "monthLabel": "Sep 2026"
-        },
-        {
           "granteeName": "Anh-Thu Le",
           "projectTitle": "Hosting an AI safety debate night at Erasmus University Rotterdam",
           "amountUsd": 300,
@@ -2154,12 +2059,6 @@
           "projectTitle": "Training stronger secret-loyalty model organisms",
           "amountUsd": 500,
           "projectSummary": "Funding data generation, model training and adversarial auditing to create diverse secretly loyal models and test levers that strengthen or weaken the behaviour.",
-          "monthLabel": "Sep 2026"
-        },
-        {
-          "granteeName": "Joseph Kostousov",
-          "projectTitle": "Emergency AI Safety Comms Fellowship for Undergrads",
-          "amountUsd": 20000,
           "monthLabel": "Sep 2026"
         },
         {
@@ -3225,12 +3124,6 @@
           "monthLabel": "Aug 2026"
         },
         {
-          "granteeName": "Nathanaël Fijalkow",
-          "projectTitle": "Is emergent misalignment about being evil, or about being an evil AI? I will run experiments with the model's identity replaced by a tomato.",
-          "amountUsd": 250,
-          "monthLabel": "Aug 2026"
-        },
-        {
           "granteeName": "Tripti Sharma",
           "projectTitle": "Field-building AI safety in Nepal: running a fellowship recruiting Nepali talent into mechanistic interpretability, evals, and AI governance research.",
           "amountUsd": 250,
@@ -3866,6 +3759,13 @@
           "monthLabel": "Jul 2026"
         },
         {
+          "granteeName": "Alfie Lamerton",
+          "projectTitle": "One month of bridge funding for Formation Research",
+          "amountUsd": 15000,
+          "projectSummary": "Supporting Formation Research's work on AI lock-in, power concentration and secret loyalties while its founding team and longer-term funding are developed.",
+          "monthLabel": "Jul 2026"
+        },
+        {
           "granteeName": "Igor Pereverzev",
           "projectTitle": "Scaling experiments on weak-model monitoring of coding agents",
           "amountUsd": 660,
@@ -4248,12 +4148,6 @@
           "projectTitle": "Constitutional Scaffolding in Continued Pre-Training for Improved Alignment Generalisation",
           "amountUsd": 3000,
           "link": "https://docs.google.com/document/d/1wPdNAcDQler7z3b8SUzmPfmn5TUoH-o38RfzyjggDoo/edit?tab=t.0",
-          "monthLabel": "Jun 2026"
-        },
-        {
-          "granteeName": "Joey Marcellino",
-          "projectTitle": "Testing failure modes of debate-style AI control schemes in the high knowledge-asymmetry regime",
-          "amountUsd": 1750,
           "monthLabel": "Jun 2026"
         },
         {
@@ -5160,12 +5054,6 @@
           "monthLabel": "May 2026"
         },
         {
-          "granteeName": "Andrew Donnellan",
-          "projectTitle": "Travelling to Australian AI Safety Forum 2026",
-          "amountUsd": 500,
-          "monthLabel": "May 2026"
-        },
-        {
           "granteeName": "Nishita Jain",
           "projectTitle": "Testing whether a sandboxed-execution monitor catches obfuscated malicious actions by LLM agents that text-level guardrails (LlamaGuard, Safiron) miss.",
           "amountUsd": 200,
@@ -5471,13 +5359,6 @@
           "monthLabel": "May 2026"
         },
         {
-          "granteeName": "Elisabeth Mira Rothweiler",
-          "projectTitle": "I have drafted a publication regarding dual-use risks of protein-ligand data regarding openly available data and AI biological design tools and would like to get funding for publication.",
-          "amountUsd": 3200,
-          "link": "https://www.linkedin.com/in/elisabeth-mira-rothweiler",
-          "monthLabel": "May 2026"
-        },
-        {
           "granteeName": "Ryan Marinelli",
           "projectTitle": "Mentoring software engineers analyzing LLM flaws via OWASP as part of an Frankfurt AI Safety project",
           "amountUsd": 450,
@@ -5700,13 +5581,6 @@
           "projectTitle": "Courses, risk research, and talent pathways for 636M Spanish speakers across four continents to close one of the field's largest language gaps.",
           "amountUsd": 700,
           "link": "https://aisafety.es/",
-          "monthLabel": "May 2026"
-        },
-        {
-          "granteeName": "Sebastian Cygert",
-          "projectTitle": "One‑week visit to Constellation",
-          "amountUsd": 2000,
-          "link": "https://multimed.org/~sebcyg/",
           "monthLabel": "May 2026"
         },
         {
@@ -6634,318 +6508,344 @@
         }
       ],
       "stats": {
-        "count": 1373,
-        "totalAmountUsd": 4399945.34,
-        "averageDaysToDecision": 5.040325294447526
+        "count": 1483,
+        "totalAmountUsd": 5073585.34,
+        "averageDaysToDecision": 5.0552108977514845
       }
     },
     "career-transition": {
       "grantees": [
         {
-          "granteeName": "Supriya Srinivasan",
+          "name": "Reece Akana",
+          "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recbl8rRhFMjBf9L8/1",
+          "imageKind": "photo",
+          "bio": "Stanford PhD in cancer biology. Former Anthropic STEM Fellow and senior scientist at Illumina.",
+          "grantPlan": "Moving into AI safety research full-time, through upskilling and two research projects.",
+          "profileUrl": "https://www.linkedin.com/in/reece-akana-83421713a/"
+        },
+        {
+          "name": "Supriya Srinivasan",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recCQAizcvFHpfA8X/1",
-          "bio": "Co-founder and managing partner of a €93M impact venture fund. Former banker.",
+          "imageKind": "photo",
+          "bio": "Co-founder and former partner of a €93M impact venture fund. Former Standard Chartered banker.",
           "grantPlan": "Exploring how to close gaps in the early-stage AI safety founding ecosystem.",
           "profileUrl": "https://www.linkedin.com/in/supriya-s/"
         },
         {
-          "granteeName": "Logan Kane",
+          "name": "Jason Bono",
+          "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/rec4PoFurbvyKmK7y/1",
+          "imageKind": "photo",
+          "bio": "PhD in nuclear physics and 2026 Breakthrough Prize laureate. Former Principal AI Advisor at ARPA-H.",
+          "grantPlan": "Working full-time on estimating AI uplift on wet-lab biology tasks on the day a model is released.",
+          "profileUrl": "https://www.linkedin.com/in/jasonbono/"
+        },
+        {
+          "name": "Daniel Chinoy",
+          "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recgiAN1zZyX33meZ/1",
+          "imageKind": "photo",
+          "bio": "Former Head of Research at Kikaku Management. Senior China and Asia analyst.",
+          "grantPlan": "Working full-time on China-focused research and analysis for AI safety.",
+          "profileUrl": "https://www.linkedin.com/in/daniel-c-56148614/"
+        },
+        {
+          "name": "Logan Kane",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recG0YIZES8yHBKP7/1",
-          "bio": "Consultant at Oliver Wyman working on AI strategy. Member of Harvard's AI Safety Student Team.",
+          "imageKind": "photo",
+          "bio": "Former consultant at Oliver Wyman. Strategy fellow at the AI Safety Student Team in Cambridge, MA.",
           "grantPlan": "Exploring founding, generalist and residency paths into AI safety.",
           "profileUrl": "https://www.linkedin.com/in/logan-kane-510/"
         },
         {
-          "granteeName": "Sebastian Hönig",
+          "name": "Sebastian Hönig",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recTwrNApcljQmevL/1",
-          "bio": "Software engineer at Bloomberg. MSc in computer science from ETH Zürich.",
-          "grantPlan": "Pursuing technical AI safety research full-time, starting with interpretability work through SPAR.",
+          "imageKind": "photo",
+          "bio": "Former software engineer at Bloomberg. MSc in computer science from ETH Zürich.",
+          "grantPlan": "Pursuing technical AI safety research full-time, focusing on exploration hacking.",
           "profileUrl": "https://www.linkedin.com/in/sebastian-hoenig/"
         },
         {
-          "granteeName": "Kirsten Horton",
+          "name": "Kirsten Horton",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/reciYMLrRbW62P73S/1",
-          "bio": "AI and energy policy researcher. King's College London.",
-          "grantPlan": "Researching compute governance full-time.",
+          "imageKind": "photo",
+          "bio": "Compute policy researcher. Former UK civil servant, most recently on power for AI data centers.",
+          "grantPlan": "Researching middle-power compute buildout, compute governance and compute verification.",
           "profileUrl": "https://www.linkedin.com/in/kirsten-horton/"
         },
         {
-          "granteeName": "Boyd Kane",
-          "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/rec7VqjCoMFo5ZFUf/1",
-          "bio": "Technical alignment researcher and MATS scholar.",
-          "grantPlan": "Using steering vectors to audit language models for misaligned behaviour.",
-          "profileUrl": "https://www.linkedin.com/in/boydrkane/"
-        },
-        {
-          "granteeName": "Rowan Howard-Jones",
+          "name": "Rowan Howard-Jones",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/rec8IknzT979UmRf7/1",
+          "imageKind": "photo",
           "bio": "AI safety researcher tracking AI agent swarms online with Swarmchasing.",
           "grantPlan": "Working full-time on monitoring and detecting misaligned AI agent swarms.",
           "profileUrl": "https://www.linkedin.com/in/rowamber/"
         },
         {
-          "granteeName": "Ananya Krishna",
+          "name": "Ananya Krishna",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recC42JiQZrvBm24D/1",
+          "imageKind": "photo",
           "bio": "ML engineer at SpaceX. Yale applied mathematics graduate.",
           "grantPlan": "Pursuing an Oxford DPhil at the intersection of AI safety and biosecurity.",
           "profileUrl": "https://www.linkedin.com/in/ananya-krishna-a95116215/"
         },
         {
-          "granteeName": "Arthur Burston",
+          "name": "Arthur Burston",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recP8pE35niW4cXC3/1",
+          "imageKind": "photo",
           "bio": "Led a study of biosecurity grantmakers. Runner-up at Apart Research's AIxBio hackathon.",
           "grantPlan": "Working full-time on how philanthropy can help the UK government build biosecurity resilience.",
           "profileUrl": "https://www.linkedin.com/in/arthur-burston-777166373/"
         },
         {
-          "granteeName": "Sam Meacham",
+          "name": "Sam Meacham",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/rec7iQgnfzAqCBbCh/1",
+          "imageKind": "photo",
           "bio": "Former investor at Bridgewater Associates. Harvard graduate.",
           "grantPlan": "Moving into AI safety governance and policy work.",
           "profileUrl": "https://www.linkedin.com/in/sam-meacham-065141145/"
         },
         {
-          "granteeName": "Christos Papalitsas",
-          "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recsVD8e5SPhP2IBz/1",
-          "bio": "Senior manager for scientific computing and HPC at Pfizer. Computer science PhD.",
-          "grantPlan": "Developing safety methods for open-weight biological AI models.",
-          "profileUrl": "https://www.linkedin.com/in/papalitsas/"
-        },
-        {
-          "granteeName": "Robin Hueber",
+          "name": "Robin Hueber",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recJzEJOSOIQBLJf5/1",
-          "bio": "Staff software engineer across startups and a unicorn. Former city councillor in Darmstadt.",
-          "grantPlan": "Exploring work on AI power concentration, using his engineering and political background.",
+          "imageKind": "photo",
+          "bio": "Former staff software engineer across startups and a unicorn. Former city councillor in Darmstadt.",
+          "grantPlan": "Exploring work on AI power concentration, drawing on an engineering and political background.",
           "profileUrl": "https://www.linkedin.com/in/robin-hueber/"
         },
         {
-          "granteeName": "Jay Kimmel",
+          "name": "Jay Kimmel",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recNI6qDOg3ZnmRYx/1",
-          "bio": "Former diplomat focused on China and emerging technology. Johns Hopkins SAIS.",
+          "imageKind": "photo",
+          "bio": "Former U.S. diplomat of 18 years, including trade and technology work in Beijing. MA from Johns Hopkins SAIS.",
           "grantPlan": "Researching and publishing on US-China cooperation on AI safety.",
           "profileUrl": "https://www.linkedin.com/in/jaymkimmel/"
         },
         {
-          "granteeName": "David Bravo Comas",
+          "name": "David Bravo Comas",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recY0nicPhLURlI7l/1",
+          "imageKind": "photo",
           "bio": "Independent AI verification researcher. Part of AI Safety Barcelona.",
           "grantPlan": "Researching AI verification full-time.",
           "profileUrl": "https://www.linkedin.com/in/david-bravo-comas/"
         },
         {
-          "granteeName": "Daniel Hines",
+          "name": "Daniel Hines",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recAHsI3nLYAwQyoS/1",
-          "bio": "Software engineer at Anduril. Works in functional programming, type theory and distributed systems.",
-          "grantPlan": "Moving from software engineering into full-time AI safety work.",
+          "imageKind": "photo",
+          "bio": "Former senior software engineer at Anduril. Works in functional programming and distributed systems.",
+          "grantPlan": "Starting a company to secure humanity's comms devices.",
           "profileUrl": "https://www.linkedin.com/in/daniel-hines-4852bb1a7/"
         },
         {
-          "granteeName": "Marissa Liu",
+          "name": "Marissa Liu",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/rec9AZJtMVsSSWpKS/1",
-          "bio": "Founding engineer in climate tech. Built the data engine that calculates the equivalent of the EU's emissions for companies like Walmart and Blackrock",
+          "imageKind": "photo",
+          "bio": "Former founding engineer in climate tech. Built the data engine that calculates the equivalent of the EU's emissions for companies like Walmart and BlackRock",
           "grantPlan": "Researching the RL dynamics of metagaming and AI debate",
           "profileUrl": "https://www.linkedin.com/in/marissajliu/"
         },
         {
-          "granteeName": "Leona Mollica",
+          "name": "Leona Mollica",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/reca73e95IPoRl0Yg/1",
+          "imageKind": "photo",
           "bio": "Philosophy PhD from the University of Pittsburgh.",
           "grantPlan": "Moving into AI safety research from academic philosophy.",
           "profileUrl": "https://www.linkedin.com/in/leona-mollica-a94a66444/"
         },
         {
-          "granteeName": "Samuel Knoche",
+          "name": "Samuel Knoche",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recc64BEjmztM2J8m/1",
-          "bio": "Self-taught ML engineer. Writes on continual learning and sample efficiency on LessWrong.",
+          "imageKind": "photo",
+          "bio": "Former ML engineer at Helm & Nagel. Writes on continual learning and sample efficiency on LessWrong.",
           "grantPlan": "Doing independent AI safety research at LISA in London.",
           "profileUrl": "https://www.linkedin.com/in/samuel-knoche-386007127/"
         },
         {
-          "granteeName": "Caitlin Mah",
+          "name": "Caitlin Mah",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/rec1Nu5gUbeumn7li/1",
-          "bio": "Public policy at the University of Toronto's Munk School. MARS and PRISM fellow.",
-          "grantPlan": "Working full-time on AI governance research.",
+          "imageKind": "photo",
+          "bio": "Political science graduate from the University of Toronto. MARS and PRISM research fellow.",
+          "grantPlan": "Moving into full-time AI safety work in policy, generalist or grantmaking roles.",
           "profileUrl": "https://www.linkedin.com/in/caitlin-mah/"
         },
         {
-          "granteeName": "Laurence Wroe",
+          "name": "Laurence Wroe",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/reci6K4U2pBO6LVYw/1",
+          "imageKind": "photo",
           "bio": "Accelerator physicist and former CERN senior fellow. Oxford PhD in particle physics.",
-          "grantPlan": "Pursuing mentored technical AI safety research on open-weight model risks.",
+          "grantPlan": "Did technical AI safety research full-time; since appointed CEO of ARENA.",
           "profileUrl": "https://www.laurencewroe.com/"
         },
         {
-          "granteeName": "David Zeidler",
+          "name": "David Zeidler",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/rec0rw2HvHRP2M5pd/1",
+          "imageKind": "photo",
           "bio": "Mathematician with an MSc from Dalhousie University.",
-          "grantPlan": "Pursuing mathematical AI safety research full-time.",
+          "grantPlan": "Pursuing mathematical AI safety research alongside AI safety field-building.",
           "profileUrl": "https://www.linkedin.com/in/david-zeidler"
         },
         {
-          "granteeName": "Gabriel Levie",
+          "name": "Gabriel Levie",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recVz8xGiUVoti97K/1",
-          "bio": "Co-founder of Wequity, a legal AI startup that raised a €2.5M seed.",
-          "grantPlan": "Building evaluations testing whether frontier models can help concentrate power.",
+          "imageKind": "photo",
+          "bio": "Co-founded Wequity, a legal and compliance AI startup that raised $2.9M.",
+          "grantPlan": "Building Democratic Intelligence, to bring worker voice and democratic input into AI governance.",
           "profileUrl": "https://www.linkedin.com/in/gabriel-levie-623654117/"
         },
         {
-          "granteeName": "John Hoopes",
-          "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recaPovJC0nNpBnKi/1",
-          "bio": "Co-founder of climate-tech startup Toucan. Research affiliate at the University of Maryland.",
-          "grantPlan": "Prototyping location-verification tools and writing on compute governance.",
-          "profileUrl": "https://johnx.co/"
-        },
-        {
-          "granteeName": "Michael Wilkinson",
+          "name": "Michael Wilkinson",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recxWPF7mKzLNSUqV/1",
+          "imageKind": "photo",
           "bio": "Founder and former CEO who built and scaled a venture company.",
           "grantPlan": "Exploring founding or leading a new AI safety organisation.",
           "profileUrl": "https://www.linkedin.com/in/mewilkinson1/"
         },
         {
-          "granteeName": "Amar Pandya",
+          "name": "Amar Pandya",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/reczk2SgPNaB5sDva/1",
-          "bio": "RAND technology and security policy fellow. Former US Senate legislative staffer.",
+          "imageKind": "photo",
+          "bio": "Former RAND technology and security policy fellow and US Senate legislative staffer.",
           "grantPlan": "Moving into AI biosecurity, critically evaluating AI bio evaluations.",
           "profileUrl": "https://www.linkedin.com/in/amarpandya/"
         },
         {
-          "granteeName": "Andreas Hermann",
+          "name": "Andreas Hermann",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recc06uILmkIfPC42/1",
+          "imageKind": "photo",
           "bio": "Former director of AI/ML Engineering at Syndigo",
           "grantPlan": "Going full-time on technical AI safety research.",
           "profileUrl": "https://www.linkedin.com/in/andreas-hermann-4b7a4814a/"
         },
         {
-          "granteeName": "Morgan Sinclaire",
+          "name": "Morgan Sinclaire",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recLRDicIDJuztR6O/1",
+          "imageKind": "photo",
           "bio": "Theoretical computer science PhD student. Co-authored an AI control safety-case paper.",
           "grantPlan": "Pursuing AI control research on untrusted monitoring and collusion.",
           "profileUrl": "https://www.linkedin.com/in/morgansinclaire/"
         },
         {
-          "granteeName": "Machiko Hirota",
+          "name": "Machiko Hirota",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/rechyQlBH9MiXK6Jk/1",
+          "imageKind": "photo",
           "bio": "Software engineer. Built an open-source Japanese speech-recognition model at a Tokyo AI lab.",
-          "grantPlan": "Building AI safety research capacity in Japan.",
-          "profileUrl": "https://docs.google.com/document/d/1K4qkHPX_DC_AEuSY-jcLd_z5vRJyoutX/edit?usp=sharing&ouid=107780344215822860596&rtpof=true&sd=true"
+          "grantPlan": "Building AI safety research capacity in Japan."
         },
         {
-          "granteeName": "Vachagan Melikian",
+          "name": "Vachagan Melikian",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/reccwPU7pywps7YPH/1",
+          "imageKind": "photo",
           "bio": "Computer science graduate and former Twitch engineering intern. Founded Rutgers AI Safety.",
           "grantPlan": "Pursuing technical AI safety research full-time",
           "profileUrl": "https://www.linkedin.com/in/vachagan-melikian/"
         },
         {
-          "granteeName": "Chris Harig",
+          "name": "Chris Harig",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recQwiyjarXUgDxpV/1",
-          "bio": "Startup co-founder and engineer. Contributor to UK AISI's control research repo.",
-          "grantPlan": "Doing AI control research full-time, building on his computer-use control work.",
+          "imageKind": "photo",
+          "bio": "Startup co-founder and engineer. Published with FAI.",
+          "grantPlan": "Alignment and governance work.",
           "profileUrl": "https://www.linkedin.com/in/chris-harig/"
         },
         {
-          "granteeName": "Wey Xie",
+          "name": "Wey Xie",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recl3hzu2B43GGUrI/1",
+          "imageKind": "photo",
           "bio": "Former top-stakes professional poker player.",
           "grantPlan": "Moving into full-time AI safety research in the UK.",
-          "profileUrl": "https://linkedin.com/in/weyxie"
+          "profileUrl": "https://www.linkedin.com/in/weyxie/"
         },
         {
-          "granteeName": "Jitse Goutbeek",
-          "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/receM0sVkHlkHaa5j/1",
-          "bio": "Talos Fellow. Worked on international AI strategy at the Dutch Ministry of Foreign Affairs.",
-          "grantPlan": "Publishing research on Europe's leverage over the AI compute supply chain.",
-          "profileUrl": "https://www.linkedin.com/in/jitsegoutbeek/"
-        },
-        {
-          "granteeName": "Steven Jozef",
+          "name": "Steven Jozef",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recypZJs2TSm1wcqO/1",
-          "bio": "Managing Director of Brooklyn Game Lab.",
+          "imageKind": "photo",
+          "bio": "Former Managing Director of Brooklyn Game Lab. Now Chief of Staff at Secure AI Project.",
           "grantPlan": "Moving into an AI safety operations role",
           "profileUrl": "https://www.linkedin.com/in/steven-jozef/"
         },
         {
-          "granteeName": "Danielle Krage",
+          "name": "Danielle Krage",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/rec50gyd1jV6F9FV7/1",
+          "imageKind": "photo",
           "bio": "Communication and public-speaking coach for tech company leaders. TEDx speaker coach.",
-          "grantPlan": "Mapping people-support and conflict-resolution needs across AI safety organisations.",
+          "grantPlan": "Providing speaker coaching support for AI safety organizations.",
           "profileUrl": "https://www.linkedin.com/in/daniellekrage"
         },
         {
-          "granteeName": "David Gringras",
+          "name": "David Gringras",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recruoiBmWQTORZHU/1",
-          "bio": "Harvard Frank Knox Fellow with a background in medicine, law, and health policy.",
-          "grantPlan": "Moving into full-time AI governance research on evaluation reliability and field strategy.",
+          "imageKind": "photo",
+          "bio": "Former Harvard Frank Knox Fellow with a background in medicine, law, and health policy.",
+          "grantPlan": "Joining the Transformative AI Fund (EA Funds) as a grantmaker.",
           "profileUrl": "https://davidgringras.com/"
         },
         {
-          "granteeName": "Patrick Cannon",
+          "name": "Patrick Cannon",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recxiCLloElGHg5fp/1",
+          "imageKind": "photo",
           "bio": "Statistics PhD and former Amazon applied scientist. 7+ years in ML research.",
           "grantPlan": "Building an evaluation harness for learned verifiers, moving into scalable oversight research.",
           "profileUrl": "https://patrickcannon.cc/"
         },
         {
-          "granteeName": "Allegra Cohen",
+          "name": "Allegra Cohen",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/rec1NvDiGlCUxvHVR/1",
-          "bio": "Program Director at the AI Objectives Institute. Former DARPA programme lead.",
-          "grantPlan": "Developing a field guide to epistemic agency in the context of gradual disempowerment.",
+          "imageKind": "photo",
+          "bio": "Former DARPA Innovation Fellow who led a program at the AI Objectives Institute.",
+          "grantPlan": "Building the Field Guide to Thinking for Ourselves in the Age of AI.",
           "profileUrl": "https://www.linkedin.com/in/allegra-cohen"
         },
         {
-          "granteeName": "Lucas Duarte",
+          "name": "Lucas Duarte",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recPCk3IuLhZGRc6z/1",
-          "bio": "Co-founder of a Brazilian B2B legal-tech startup. Fractional COO in climate tech.",
+          "imageKind": "photo",
+          "bio": "Co-founder of a Brazilian B2B legal-tech startup. Now Head of Operations at BlueDot Impact.",
           "grantPlan": "Exploring founding or joining an AI safety organisation, bringing startup and operations experience.",
           "profileUrl": "https://www.linkedin.com/in/lucas-duarte-nunes/"
         },
         {
-          "granteeName": "Matt Stults",
-          "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/rec24K8Mnomw7qus0/1",
-          "bio": "Former principal engineer at Hypnos. 8.5 years at Google building ML training pipelines.",
-          "grantPlan": "Pursuing empirical AI misalignment research full-time.",
-          "profileUrl": "https://www.linkedin.com/in/matthew-stults-62763a4b/?skipRedirect=true"
-        },
-        {
-          "granteeName": "Roshni Lulla",
+          "name": "Roshni Lulla",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recRk4yckOyfdrEmc/1",
+          "imageKind": "photo",
           "bio": "Cognitive neuroscience PhD from USC. First author on a model-organisms-of-misalignment paper.",
           "grantPlan": "Pursuing interpretability research full-time.",
           "profileUrl": "https://www.linkedin.com/in/roshni-lulla/"
         },
         {
-          "granteeName": "Sandy Tanwisuth",
+          "name": "Sandy Tanwisuth",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recBfcHW8m2UwaM4O/1",
-          "bio": "MATS scholar and former CHAI visiting scholar.",
+          "imageKind": "photo",
+          "bio": "Independent AI alignment researcher. Former MATS research scholar and CHAI research intern.",
           "grantPlan": "Pursuing theoretical alignment research full-time.",
           "profileUrl": "https://sandytanwisuth.web.app/"
         },
         {
-          "granteeName": "Andrew (AJ) Weeks",
+          "name": "Andrew (AJ) Weeks",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recvkh5i1GBtFGuLr/1",
-          "bio": "Graphics programmer in the games industry, 8 years. Organiser of Stockholm AI Safety.",
+          "imageKind": "photo",
+          "bio": "Former graphics programmer in the games industry, 8 years. Organizer of Stockholm AI Safety.",
           "grantPlan": "Working towards becoming a technical AI safety research engineer.",
           "profileUrl": "https://www.linkedin.com/in/aj-weeks"
         },
         {
-          "granteeName": "Guido Bergman",
+          "name": "Guido Bergman",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/rec8eI26OLI7ua8z0/1",
-          "bio": "Full-stack engineer at TDI. NeurIPS and ICLR workshop co-author.",
+          "imageKind": "photo",
+          "bio": "Former full-stack developer at TDI. NeurIPS and ICLR workshop co-author.",
           "grantPlan": "Pursuing technical AI safety research full-time.",
           "profileUrl": "https://www.linkedin.com/in/guido-ernesto-bergman-2251bb203/"
         },
         {
-          "granteeName": "Kirill Myagkov",
+          "name": "Kirill Myagkov",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/rec00eF72iKmBde7I/1",
-          "bio": "Co-founder and CEO of ATOMYX. Former CEO of Sagehen Capital.",
+          "imageKind": "photo",
+          "bio": "Former co-founder and CEO of ATOMYX, a nanotechnology startup for radiation therapy.",
           "grantPlan": "Exploring AI safety and biosecurity problem spaces to scope a new organisation.",
           "profileUrl": "https://www.linkedin.com/in/kirill-myagkov/"
         }
       ],
       "stats": {
-        "count": 85,
-        "totalAmountUsd": 5342665,
+        "count": 91,
+        "totalAmountUsd": 5684850.6,
         "averageDaysToDecision": 12
       }
     }
