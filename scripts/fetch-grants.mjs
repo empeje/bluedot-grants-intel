@@ -5,8 +5,9 @@
 import { writeFile, mkdir } from "node:fs/promises";
 
 const BASE = "https://bluedot.org/api/trpc";
-const call = async (proc) => {
-  const res = await fetch(`${BASE}/${proc}`, { headers: { accept: "application/json" } });
+const call = async (proc, input) => {
+  const qs = input === undefined ? "" : `?input=${encodeURIComponent(JSON.stringify(input))}`;
+  const res = await fetch(`${BASE}/${proc}${qs}`, { headers: { accept: "application/json" } });
   if (!res.ok) throw new Error(`${proc}: HTTP ${res.status}`);
   return (await res.json()).result.data;
 };
@@ -18,7 +19,7 @@ const call = async (proc) => {
 const [rapid, rapidStats, ctGrantees, ctStats] = await Promise.all([
   call("grants.getAllPublicRapidGrantees"),
   call("grants.getRapidGrantStats"),
-  call("grants.getAllPublicCareerTransitionGrantees"),
+  call("grants.getPublicGrantees", { slug: "career-transition" }),
   call("grants.getCareerTransitionGrantStats"),
 ]);
 
