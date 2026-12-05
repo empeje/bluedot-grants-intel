@@ -1,13 +1,58 @@
 {
-  "fetchedAt": "2026-12-04T09:58:10.265Z",
+  "fetchedAt": "2026-12-05T11:55:44.570Z",
   "source": "https://bluedot.org/api/trpc",
   "types": {
     "rapid": {
       "grants": [
         {
+          "granteeName": "Lydia Nottingham",
+          "projectTitle": "Forward Pass Institute - Event Support",
+          "amountUsd": 20000,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Calum Kessler",
+          "projectTitle": "Travelling to SF for networking and projects in AI safety",
+          "amountUsd": 2000,
+          "monthLabel": "Nov 2026"
+        },
+        {
           "granteeName": "Lachlan Ewart",
           "projectTitle": "More compute for the Mercial Research Fellowship",
           "amountUsd": 2000,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Kushal Baranwal",
+          "projectTitle": "Cloud GPU and API credits to RL-train Thinking Machines' open variable-loop model to control its chain of thought, then measure how this changes with loop count.",
+          "amountUsd": 1200,
+          "link": "https://kbwal.github.io/",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Sam Alexandroni",
+          "projectTitle": "Frontier AI Risk Briefing at the Frontline Club in London for mid-senior communicators and policy advisors, taking place on 13 January 2027.",
+          "amountUsd": 19600,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Sohan Venkatesh",
+          "projectTitle": "Travel and accommodation funding to attend AI safety events in the Bay Area",
+          "amountUsd": 3600,
+          "link": "https://www.linkedin.com/in/sohan-venkatesh/",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Matt Broerman, Bill Yanelli, Jesse Vig",
+          "projectTitle": "Demonstrating telemetry in the Inspect ecosystem",
+          "amountUsd": 19100,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "James Sykes",
+          "projectTitle": "Compute to support a research project I’m facilitating on Multi-Agent Situational Awareness.",
+          "amountUsd": 1000,
+          "link": "https://mercial.uk/fellowship.html#stream-sabina",
           "monthLabel": "Nov 2026"
         },
         {
@@ -17,10 +62,37 @@
           "monthLabel": "Nov 2026"
         },
         {
+          "granteeName": "Kees Brinkmans",
+          "projectTitle": "An AI Safety Co-Founding Sprint in San Francisco, for people to meet their co-founder and trial working with then.",
+          "amountUsd": 20000,
+          "link": "https://luma.com/89n5hlmt",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Yixin(Amanda) Yin",
+          "projectTitle": "Travel to the Dec 4–5 AI Safety Career Fair & Founders Summit in San Francisco to pursue opportunities in technical safety roles and better develop a long-horizon agent evaluation project.",
+          "amountUsd": 1200,
+          "link": "https://www.linkedin.com/in/amanda-yin/",
+          "monthLabel": "Nov 2026"
+        },
+        {
           "granteeName": "Sheikh Abdur Raheem Ali",
           "projectTitle": "Travel to the Coevolution Conference (SF, Dec 4–6) to meet speakers David Africa and Joshua Achiam and reconnect with co-host Anima Labs on model psychology, AI welfare and verification.",
           "amountUsd": 1650,
           "link": "https://abdur-raheem.com/",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Shen Zhou Hong",
+          "projectTitle": "Flight to relocate from Bucharest to Boston on my newly approved H-1B, so I can work in-person at Active Site on RCTs and other studies that evaluate the biosecurity risks of frontier AI.",
+          "amountUsd": 2500,
+          "link": "https://www.linkedin.com/in/shenzhouhong/",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Diari Shareef",
+          "projectTitle": "API compute to test whether LLM agents cheat, sabotage or collude more when competing against a rival on impossible tasks",
+          "amountUsd": 3650,
           "monthLabel": "Nov 2026"
         },
         {
@@ -85,10 +157,22 @@
           "monthLabel": "Nov 2026"
         },
         {
+          "granteeName": "Janet Zhong and Jan Chen",
+          "projectTitle": "AI safety research project on detecting unverbalized honeypot awareness to be completed in the next 4-8 weeks.",
+          "amountUsd": 4400,
+          "monthLabel": "Nov 2026"
+        },
+        {
           "granteeName": "Sripad Karne",
           "projectTitle": "I'm going to NeurIPS in Atlanta to present my poster at the JUDGe workshop and to meet people in AI safety before I graduate in December.",
           "amountUsd": 1615,
           "link": "https://openreview.net/forum?id=j1kTaqzHmD&referrer=%5Bthe%20profile%20of%20Sripad%20Karne%5D(%2Fprofile%3Fid%3D~Sripad_Karne1)",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Christian Deubel",
+          "projectTitle": "Compute and judge costs for research on which features of fine-tuning data loosen a model's safety, break its capabilities, or make it misaligned.",
+          "amountUsd": 1200,
           "monthLabel": "Nov 2026"
         },
         {
@@ -101,6 +185,13 @@
           "granteeName": "Victor Ayllon",
           "projectTitle": "Testing Project Sprint Idea",
           "amountUsd": 100,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Clement Legentilhomme",
+          "projectTitle": "Support 3-4 months of independent research, skill development, and pursuing opportunities towards a career in AI safety.",
+          "amountUsd": 4000,
+          "link": "https://www.lesswrong.com/users/clement-l",
           "monthLabel": "Nov 2026"
         },
         {
@@ -170,6 +261,19 @@
           "monthLabel": "Nov 2026"
         },
         {
+          "granteeName": "Tymon Sosnowski",
+          "projectTitle": "We will allocate the funds to rent a venue for organizing Poland's first AI Safety Hackathon.",
+          "amountUsd": 1500,
+          "link": "https://ho-ho-hack.vercel.app/",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Matilda",
+          "projectTitle": "Travel to NeurIPS 2026 in Sydney (6–12 Dec) to meet AI researchers and potential hires, and to get feedback on Sonata Labs' method for evaluating alignment failures in realistic deployment scenarios.",
+          "amountUsd": 5000,
+          "monthLabel": "Nov 2026"
+        },
+        {
           "granteeName": "Jason Lu",
           "projectTitle": "AI subscriptions to assist with coding/research for a scalable oversight project.",
           "amountUsd": 1700,
@@ -199,6 +303,18 @@
           "granteeName": "Louis Sloot",
           "projectTitle": "Compute for technical AIS research.",
           "amountUsd": 2000,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Tara Kuthanova and Stef Deuring",
+          "projectTitle": "An Amsterdam workshop for 30-40 participants, primarily newcomers, combining AI risk discussions and zine-making with next steps through SAIN Amsterdam and BlueDot.",
+          "amountUsd": 1300,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Bill Chen",
+          "projectTitle": "I will spend 2-3 months figuring out whats the highest impact thing I can do post-METR report updating timelines to ~9-14 months.",
+          "amountUsd": 17200,
           "monthLabel": "Nov 2026"
         },
         {
@@ -333,9 +449,22 @@
           "monthLabel": "Nov 2026"
         },
         {
+          "granteeName": "Andrew Jin",
+          "projectTitle": "Honesty audit and predictions for model fine-tuning.",
+          "amountUsd": 150,
+          "monthLabel": "Nov 2026"
+        },
+        {
           "granteeName": "Jord Nguyen",
           "projectTitle": "Travel support to the Bay Area to attend conferences",
           "amountUsd": 2800,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Chengheng Li",
+          "projectTitle": "Funding for Safe AI Lausanne operations (MATS AI Safety Series Talks)",
+          "amountUsd": 1340,
+          "link": "https://lausanne.aisafety.ch/",
           "monthLabel": "Nov 2026"
         },
         {
@@ -349,6 +478,13 @@
           "projectTitle": "Dinner: 16 executives learn about catastrophic AI risk with BlueDot facilitator, discuss and leave with a concrete next step, starting with BlueDot's AGI Strategy course.",
           "amountUsd": 2400,
           "link": "https://www.linkedin.com/in/camillabalbis/",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Henry Castillo",
+          "projectTitle": "We are running a hackathon at Constellation to develop methods to trace model distillation.",
+          "amountUsd": 15000,
+          "link": "https://constellation-model-genealogy-hackathon.github.io/",
           "monthLabel": "Nov 2026"
         },
         {
@@ -628,6 +764,13 @@
           "projectTitle": "Funding for travel, accommodation and registration related to the BIOAISS workshop at ACSAC 2026 LA.",
           "amountUsd": 1800,
           "link": "https://riothomas234.github.io/assets/synthesislog_camera_ready_final.pdf",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Hunar Batra",
+          "projectTitle": "Travel Funding to present my first-author NeurIPS 2026 Main Track Paper “Multimodal Model Diffing for Feature Discovery and Control”",
+          "amountUsd": 3950,
+          "link": "https://hunarbatra.com/MMDiff/",
           "monthLabel": "Nov 2026"
         },
         {
@@ -6508,9 +6651,9 @@
         }
       ],
       "stats": {
-        "count": 1483,
-        "totalAmountUsd": 5073585.34,
-        "averageDaysToDecision": 5.0552108977514845
+        "count": 1485,
+        "totalAmountUsd": 5079085.34,
+        "averageDaysToDecision": 5.04137312459227
       }
     },
     "career-transition": {
@@ -6844,8 +6987,8 @@
         }
       ],
       "stats": {
-        "count": 91,
-        "totalAmountUsd": 5684850.6,
+        "count": 92,
+        "totalAmountUsd": 5834850.6,
         "averageDaysToDecision": 12
       }
     }
