@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T11:55:44.570Z",
+  "fetchedAt": "2026-12-06T11:52:18.432Z",
   "source": "https://bluedot.org/api/trpc",
   "types": {
     "rapid": {
@@ -1105,13 +1105,6 @@
           "monthLabel": "Oct 2026"
         },
         {
-          "granteeName": "Philip Harker",
-          "projectTitle": "Bay Area playtests of The Commons Problem, an AI Governance Megagame.",
-          "amountUsd": 7450,
-          "link": "https://thecommonsproblem.com/",
-          "monthLabel": "Oct 2026"
-        },
-        {
           "granteeName": "Rahul Marchand",
           "projectTitle": "Building a scalable methodology for evaluating mechanistic goal-directedness in agents.",
           "amountUsd": 7500,
@@ -2202,14 +2195,6 @@
           "projectTitle": "Training stronger secret-loyalty model organisms",
           "amountUsd": 500,
           "projectSummary": "Funding data generation, model training and adversarial auditing to create diverse secretly loyal models and test levers that strengthen or weaken the behaviour.",
-          "monthLabel": "Sep 2026"
-        },
-        {
-          "granteeName": "Caleb DeLeeuw",
-          "projectTitle": "Launching BystanderBench as a public leaderboard",
-          "amountUsd": 500,
-          "projectSummary": "Funding API runs, GPU time and human checking for a leaderboard measuring whether AI agents report serious wrongdoing, with updates for one year.",
-          "link": "https://docs.google.com/document/d/1wdrk6igKBt1AMABlYw9QVvUql2RDSiK3/edit",
           "monthLabel": "Sep 2026"
         },
         {
@@ -6651,13 +6636,21 @@
         }
       ],
       "stats": {
-        "count": 1485,
-        "totalAmountUsd": 5079085.34,
-        "averageDaysToDecision": 5.04137312459227
+        "count": 1373,
+        "totalAmountUsd": 4357959.75,
+        "averageDaysToDecision": 5.041327029670655
       }
     },
     "career-transition": {
       "grantees": [
+        {
+          "name": "Nolan Lwin",
+          "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recWdBB88lV30nKlm/1",
+          "imageKind": "photo",
+          "bio": "Former Member of Technical Staff at Oracle. Built Forall, an open-source agent for formal verification.",
+          "grantPlan": "Building Astrio Labs, an applied research lab using formal verification to advance AI safety.",
+          "profileUrl": "https://www.linkedin.com/in/nolan-lwin/"
+        },
         {
           "name": "Reece Akana",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recbl8rRhFMjBf9L8/1",
@@ -6987,8 +6980,8 @@
         }
       ],
       "stats": {
-        "count": 92,
-        "totalAmountUsd": 5834850.6,
+        "count": 87,
+        "totalAmountUsd": 5598318.6,
         "averageDaysToDecision": 12
       }
     }
