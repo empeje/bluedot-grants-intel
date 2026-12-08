@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T13:21:51.590Z",
+  "fetchedAt": "2026-12-08T14:23:41.194Z",
   "source": "https://bluedot.org/api/trpc",
   "types": {
     "rapid": {
@@ -133,6 +133,13 @@
           "projectTitle": "GPU compute and research tools to study how reasoning can improve AI safety monitors’ accuracy and obtain tighter PAC-Bayes generalization bound of their performance on new examples in the real world.",
           "amountUsd": 4000,
           "link": "https://www.linkedin.com/in/amanda-yin/",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Angel Iniego",
+          "projectTitle": "SAIPH needs a shared, org-owned event kit so its volunteer team can run reliable hybrid AI safety talks, workshops and accelerator sessions across the Philippines.",
+          "amountUsd": 700,
+          "link": "https://safeai.ph/events/",
           "monthLabel": "Nov 2026"
         },
         {
@@ -6636,13 +6643,29 @@
         }
       ],
       "stats": {
-        "count": 1373,
-        "totalAmountUsd": 4357959.75,
-        "averageDaysToDecision": 5.027196921103239
+        "count": 1374,
+        "totalAmountUsd": 4358659.75,
+        "averageDaysToDecision": 5.007698362720371
       }
     },
     "career-transition": {
       "grantees": [
+        {
+          "name": "Denis Lim",
+          "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/reck05Y6NRzvAjdSg/1",
+          "imageKind": "photo",
+          "bio": "Former software engineer at Scale AI, Two Sigma and Amazon. MS in computer science from USC.",
+          "grantPlan": "Moving into interpretability and alignment research engineering full-time.",
+          "profileUrl": "https://www.linkedin.com/in/denis-manuel-lim/"
+        },
+        {
+          "name": "Jessica Alfoldi",
+          "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recPbgZm58OS2p4B4/1",
+          "imageKind": "photo",
+          "bio": "Former COO at Speculative Technologies. Previously scaled Biobot's lab to deliver a CDC contract.",
+          "grantPlan": "Exploring biosecurity, to found a new organisation or help scale an existing one.",
+          "profileUrl": "https://www.linkedin.com/in/jessica-alfoldi-10394a7/"
+        },
         {
           "name": "Nolan Lwin",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recWdBB88lV30nKlm/1",
