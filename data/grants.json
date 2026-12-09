@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T14:23:41.194Z",
+  "fetchedAt": "2026-12-09T16:41:22.481Z",
   "source": "https://bluedot.org/api/trpc",
   "types": {
     "rapid": {
@@ -11,9 +11,29 @@
           "monthLabel": "Dec 2026"
         },
         {
+          "granteeName": "Deniz Bas",
+          "projectTitle": "Travel and 3 nights' lodging (London-SF, Dec 11-14) to attend AI Horizons Forum",
+          "amountUsd": 2500,
+          "monthLabel": "Nov 2026"
+        },
+        {
           "granteeName": "Calum Kessler",
           "projectTitle": "Travelling to SF for networking and projects in AI safety",
           "amountUsd": 2000,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Anshuman Singh",
+          "projectTitle": "Travel assitance for AI Horizons Forum in San Francisco: https://www.aihorizonsforum.org/",
+          "amountUsd": 3750,
+          "link": "https://www.aihorizonsforum.org/",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Taras Kutsyk",
+          "projectTitle": "Cloud GPU time to test inference- and training-time measures that keep AI agents from taking harmful shortcuts.",
+          "amountUsd": 3000,
+          "link": "https://taraskutsyk.github.io/",
           "monthLabel": "Nov 2026"
         },
         {
@@ -33,6 +53,26 @@
           "granteeName": "Sam Alexandroni",
           "projectTitle": "Frontier AI Risk Briefing at the Frontline Club in London for mid-senior communicators and policy advisors, taking place on 13 January 2027.",
           "amountUsd": 19600,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Jazon Szabo",
+          "projectTitle": "An online forum for AI governance research, where people can share posts, vote and discuss ideas.",
+          "amountUsd": 3250,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Max Eng",
+          "projectTitle": "I am requesting compute costs (GPU Compute & API Inference)",
+          "amountUsd": 3000,
+          "link": "https://drive.google.com/file/d/1o3PQrTvJMr-WTHDuRDrsI-7XA35loq9g/view?usp=sharing",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Federico Barrera-Lemarchand",
+          "projectTitle": "Stress-testing multi-agent deliberation as an oversight mechanism. Does deliberation make AI monitors more reliable?",
+          "amountUsd": 1350,
+          "link": "https://scholar.google.com.ar/citations?user=jeHmhMkAAAAJ&hl=en",
           "monthLabel": "Nov 2026"
         },
         {
@@ -161,6 +201,13 @@
           "projectTitle": "Investigating if AI monitors can be swayed by a reviewee's status, rather than the reviewee's actions",
           "amountUsd": 100,
           "link": "https://www.taraprogram.org/",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Alejandro Acelas",
+          "projectTitle": "Figure out how to share AI practices across EA & AIS orgs",
+          "amountUsd": 7500,
+          "link": "https://docs.google.com/document/d/1m7gqVQb2j_BVw4zkxh4FbdMIWv0gY8smDbNA3zs2bIo/edit",
           "monthLabel": "Nov 2026"
         },
         {
@@ -355,6 +402,12 @@
           "monthLabel": "Nov 2026"
         },
         {
+          "granteeName": "Adhish Chakravorty",
+          "projectTitle": "Monitorability Tax of RL (Obfuscation of required reasoning hops in CoT, activation probing and latent reasoning models)",
+          "amountUsd": 5000,
+          "monthLabel": "Nov 2026"
+        },
+        {
           "granteeName": "Tim Farrelly",
           "projectTitle": "Buffer funding for AI Global Initiative's pilot event",
           "amountUsd": 5000,
@@ -456,9 +509,21 @@
           "monthLabel": "Nov 2026"
         },
         {
+          "granteeName": "Hemasai Suhas Kurapati",
+          "projectTitle": "Travel support to Berkeley, CA to explore AI safety roles",
+          "amountUsd": 1050,
+          "monthLabel": "Nov 2026"
+        },
+        {
           "granteeName": "Andrew Jin",
           "projectTitle": "Honesty audit and predictions for model fine-tuning.",
           "amountUsd": 150,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Leo Hyams",
+          "projectTitle": "The Cape Institute for Safe AI is hosting the African AGI Macrostrategy Summit to convene AI policy researchers from select networks (Africa, middle- and great-powers) to develop SA's macrostrategy.",
+          "amountUsd": 5500,
           "monthLabel": "Nov 2026"
         },
         {
@@ -565,6 +630,13 @@
           "projectTitle": "A professional-quality, long-form YouTube video explaining AI safety in Spanish, in the style of 80,000 Hours’ AI in Context, building on my channel @naointech (1.2M+ views in its first month).",
           "amountUsd": 8000,
           "link": "https://www.instagram.com/naointech/",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Jennifer Baik",
+          "projectTitle": "SF AI Safety Career Fair & Founders Summit 2.0",
+          "amountUsd": 5708.01,
+          "link": "https://luma.com/ais-career-fair",
           "monthLabel": "Nov 2026"
         },
         {
@@ -6643,8 +6715,8 @@
         }
       ],
       "stats": {
-        "count": 1374,
-        "totalAmountUsd": 4358659.75,
+        "count": 1389,
+        "totalAmountUsd": 4411767.76,
         "averageDaysToDecision": 5.007698362720371
       }
     },
@@ -7003,8 +7075,8 @@
         }
       ],
       "stats": {
-        "count": 87,
-        "totalAmountUsd": 5598318.6,
+        "count": 88,
+        "totalAmountUsd": 5663850.6,
         "averageDaysToDecision": 12
       }
     }
