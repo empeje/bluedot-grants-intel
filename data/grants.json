@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T22:23:47.625Z",
+  "fetchedAt": "2026-12-10T18:07:43.928Z",
   "source": "https://bluedot.org/api/trpc",
   "types": {
     "rapid": {
@@ -312,6 +312,13 @@
           "projectTitle": "To host a one-day Vancouver site for Apart Research's Agent Attribution Hackathon, bringing together 8–12 participants to work on technical AI safety research.",
           "amountUsd": 300,
           "link": "https://vancouveraisafety.org/",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Emma Krentz, Tom Taylor, Emma Rafkin",
+          "projectTitle": "Compute to continue experiments on decodability of LLM-generated languages",
+          "amountUsd": 4350,
+          "link": "https://www.lesswrong.com/posts/7eJF9p8rnaAAcKbZa/swarmish-what-happens-when-agent-swarms-create-language",
           "monthLabel": "Nov 2026"
         },
         {
@@ -6715,9 +6722,9 @@
         }
       ],
       "stats": {
-        "count": 1389,
-        "totalAmountUsd": 4411767.76,
-        "averageDaysToDecision": 5.007996222257169
+        "count": 1390,
+        "totalAmountUsd": 4416117.76,
+        "averageDaysToDecision": 5.005628045904699
       }
     },
     "career-transition": {
