@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T18:07:43.928Z",
+  "fetchedAt": "2026-12-11T19:30:42.466Z",
   "source": "https://bluedot.org/api/trpc",
   "types": {
     "rapid": {
@@ -239,13 +239,6 @@
           "granteeName": "Victor Ayllon",
           "projectTitle": "Testing Project Sprint Idea",
           "amountUsd": 100,
-          "monthLabel": "Nov 2026"
-        },
-        {
-          "granteeName": "Clement Legentilhomme",
-          "projectTitle": "Support 3-4 months of independent research, skill development, and pursuing opportunities towards a career in AI safety.",
-          "amountUsd": 4000,
-          "link": "https://www.lesswrong.com/users/clement-l",
           "monthLabel": "Nov 2026"
         },
         {
@@ -6722,9 +6715,9 @@
         }
       ],
       "stats": {
-        "count": 1390,
-        "totalAmountUsd": 4416117.76,
-        "averageDaysToDecision": 5.005628045904699
+        "count": 1389,
+        "totalAmountUsd": 4412117.76,
+        "averageDaysToDecision": 5.024837108284174
       }
     },
     "career-transition": {
@@ -6744,6 +6737,14 @@
           "bio": "Former COO at Speculative Technologies. Previously scaled Biobot's lab to deliver a CDC contract.",
           "grantPlan": "Exploring biosecurity, to found a new organisation or help scale an existing one.",
           "profileUrl": "https://www.linkedin.com/in/jessica-alfoldi-10394a7/"
+        },
+        {
+          "name": "Ondřej Kubů",
+          "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recpFBAxNganCR8be/1",
+          "imageKind": "photo",
+          "bio": "Former postdoctoral fellow at ICMAT in Madrid. PhD in mathematical physics from Czech Technical University.",
+          "grantPlan": "Working full-time on compute verification without trusted hardware, for international AI agreements.",
+          "profileUrl": "https://ondrejkubu.github.io/"
         },
         {
           "name": "Nolan Lwin",
@@ -7082,8 +7083,8 @@
         }
       ],
       "stats": {
-        "count": 88,
-        "totalAmountUsd": 5663850.6,
+        "count": 89,
+        "totalAmountUsd": 5838850.6,
         "averageDaysToDecision": 12
       }
     }
