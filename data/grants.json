@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T19:30:42.466Z",
+  "fetchedAt": "2026-12-12T18:09:21.491Z",
   "source": "https://bluedot.org/api/trpc",
   "types": {
     "rapid": {
@@ -6715,9 +6715,9 @@
         }
       ],
       "stats": {
-        "count": 1389,
-        "totalAmountUsd": 4412117.76,
-        "averageDaysToDecision": 5.024837108284174
+        "count": 1390,
+        "totalAmountUsd": 4413467.76,
+        "averageDaysToDecision": 5.0380683552029
       }
     },
     "career-transition": {
@@ -7083,8 +7083,8 @@
         }
       ],
       "stats": {
-        "count": 89,
-        "totalAmountUsd": 5838850.6,
+        "count": 90,
+        "totalAmountUsd": 5898850.6,
         "averageDaysToDecision": 12
       }
     }
