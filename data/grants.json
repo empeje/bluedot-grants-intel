@@ -1,9 +1,36 @@
 {
-  "fetchedAt": "2026-12-12T18:09:21.491Z",
+  "fetchedAt": "2026-12-13T17:38:30.592Z",
   "source": "https://bluedot.org/api/trpc",
   "types": {
     "rapid": {
       "grants": [
+        {
+          "granteeName": "David Bravo Comas",
+          "projectTitle": "Travel support to the AI Horizons Forum and a week of in-person meetings in the Bay Area",
+          "amountUsd": 1100,
+          "link": "https://www.linkedin.com/in/david-bravo-comas/",
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Niranjan Deshpande",
+          "projectTitle": "Compute for applying a technique from neuroimaging to build better steering vectors.",
+          "amountUsd": 9000,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Doug Strub",
+          "projectTitle": "An expert panel on how Indo-Pacific countries can reduce catastrophic AI risks at the National Bureau of Asian Research’s annual Pacific Technology Policy Conference in Seattle in March 2027.",
+          "amountUsd": 15850,
+          "link": "https://www.nbr.org/",
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Tim Farrelly and Daniel Gerlei",
+          "projectTitle": "Three months of bridge funding to complete and release our pilot AI crisis simulation film and establish AI Global Initiative’s ongoing operations",
+          "amountUsd": 40000,
+          "link": "https://www.aiglobalinitiative.org/",
+          "monthLabel": "Dec 2026"
+        },
         {
           "granteeName": "Lydia Nottingham",
           "projectTitle": "Forward Pass Institute - Event Support",
@@ -76,10 +103,23 @@
           "monthLabel": "Nov 2026"
         },
         {
+          "granteeName": "Nick Rui",
+          "projectTitle": "Compute and API credits for our MATS project with Neel Nanda on why emergent misalignment is easy to learn, and whether synthetic document finetuning can keep finetuning narrow.",
+          "amountUsd": 20000,
+          "monthLabel": "Nov 2026"
+        },
+        {
           "granteeName": "Sohan Venkatesh",
           "projectTitle": "Travel and accommodation funding to attend AI safety events in the Bay Area",
           "amountUsd": 3600,
           "link": "https://www.linkedin.com/in/sohan-venkatesh/",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Manu Shivakumara",
+          "projectTitle": "Updating IBBIS’ DNA synthesis screening tool (COMMEC) to align with the new US National Institute of Standards and Technology standard and comply with the US National Policy for Nucleic Acid Synthesis",
+          "amountUsd": 20000,
+          "link": "https://commec.ibbis.bio/",
           "monthLabel": "Nov 2026"
         },
         {
@@ -351,6 +391,13 @@
           "granteeName": "Arathi Arivayutham",
           "projectTitle": "I’m requesting funding for GPU compute, storage and limited API use to test whether activation probes and persona directions can detect when a monitor model knowingly approves backdoored code.",
           "amountUsd": 250,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Jess Bergs",
+          "projectTitle": "Travel to CHI 2027 in Pittsburgh",
+          "amountUsd": 2700,
+          "link": "https://www.jbergs.eu/",
           "monthLabel": "Nov 2026"
         },
         {
@@ -1181,6 +1228,12 @@
           "projectTitle": "In-person paper clubs and PowerPoint parties with food and drinks",
           "amountUsd": 1000,
           "link": "https://papers.nightlybuilds.dev/",
+          "monthLabel": "Oct 2026"
+        },
+        {
+          "granteeName": "Stepan Shabalin",
+          "projectTitle": "SPAR project, \"Exhaustive model diffing\"",
+          "amountUsd": 7000,
           "monthLabel": "Oct 2026"
         },
         {
@@ -6715,9 +6768,9 @@
         }
       ],
       "stats": {
-        "count": 1390,
-        "totalAmountUsd": 4413467.76,
-        "averageDaysToDecision": 5.0380683552029
+        "count": 1401,
+        "totalAmountUsd": 4535317.76,
+        "averageDaysToDecision": 5.038914916125102
       }
     },
     "career-transition": {
