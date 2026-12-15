@@ -1,9 +1,54 @@
 {
-  "fetchedAt": "2026-12-14T19:11:15.418Z",
+  "fetchedAt": "2026-12-15T23:02:37.158Z",
   "source": "https://bluedot.org/api/trpc",
   "types": {
     "rapid": {
       "grants": [
+        {
+          "granteeName": "Safwan Elhaj-Houssen",
+          "projectTitle": "To book flight + rent (before it gets really expensive) for the Iliad intensive (since their grant is only paid a few days before program start)",
+          "amountUsd": 2150,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "James Zhang",
+          "projectTitle": "Travel costs to London for private meetings, networking, and projects on West-China AI technical governance cooperation",
+          "amountUsd": 2100,
+          "link": "https://www.linkedin.com/in/jzhang512/",
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Yelarys Yertaiuly",
+          "projectTitle": "Travel costs to attend ARBOx5, OAISI's alignment research bootcamp in Oxford (4–15 Jan 2027)",
+          "amountUsd": 1300,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Pieter Barkema",
+          "projectTitle": "I’m requesting $200 in compute and $2000 in stipend to test whether asking a language model if it is being evaluated changes the signal that safety researchers try to measure, and how to solve it.",
+          "amountUsd": 2200,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Catherine Xu",
+          "projectTitle": "Resources to learn more about safety.",
+          "amountUsd": 4300,
+          "link": "https://cathiexu.com/",
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Vainateya Rangaraju",
+          "projectTitle": "We're integrating our tool, Orbit, with Redwood's Control Tower, which would become the first open-source multi-agent control setting.",
+          "amountUsd": 1500,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Daphne Charles",
+          "projectTitle": "Compute and API credits for an AI Safety Camp project on serve-time secret loyalties",
+          "amountUsd": 2000,
+          "link": "https://www.aisafety.camp/",
+          "monthLabel": "Dec 2026"
+        },
         {
           "granteeName": "David Bravo Comas",
           "projectTitle": "Travel support to the AI Horizons Forum and a week of in-person meetings in the Bay Area",
@@ -12,9 +57,27 @@
           "monthLabel": "Dec 2026"
         },
         {
+          "granteeName": "Elizabeth Tan",
+          "projectTitle": "Funding to travel to Apollo Research Reinforcement Learning Dynamics workshop in Constellation, Berkeley",
+          "amountUsd": 2350,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Yuxiao Li",
+          "projectTitle": "GPU compute to finish four AI safety interpretability papers from 16 researchers across four active teams, after our SPAR compute ran out mid-experiment.",
+          "amountUsd": 5000,
+          "monthLabel": "Dec 2026"
+        },
+        {
           "granteeName": "Niranjan Deshpande",
           "projectTitle": "Compute for applying a technique from neuroimaging to build better steering vectors.",
           "amountUsd": 9000,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Aniruddh Pramod",
+          "projectTitle": "1 month of living costs (Dec 14- Jan 14) to continue secret loyalties research with Formation Research and decide my next step while my CTG is pending; returned if approved.",
+          "amountUsd": 7500,
           "monthLabel": "Dec 2026"
         },
         {
@@ -36,6 +99,13 @@
           "projectTitle": "Forward Pass Institute - Event Support",
           "amountUsd": 20000,
           "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Diego Müller",
+          "projectTitle": "3 months of full-time funding to build the Munich AI Safety Student Initiative and run compute verification research, plus GPU compute and API credits for experiments",
+          "amountUsd": 5550,
+          "link": "https://munichaisafety.com/student-initiative/",
+          "monthLabel": "Nov 2026"
         },
         {
           "granteeName": "Deniz Bas",
@@ -279,6 +349,13 @@
           "granteeName": "Victor Ayllon",
           "projectTitle": "Testing Project Sprint Idea",
           "amountUsd": 100,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Clement Legentilhomme",
+          "projectTitle": "Support 3-4 months of independent research, skill development, and pursuing opportunities towards a career in AI safety.",
+          "amountUsd": 4000,
+          "link": "https://www.lesswrong.com/users/clement-l",
           "monthLabel": "Nov 2026"
         },
         {
@@ -1297,6 +1374,13 @@
           "granteeName": "Egor Zverev",
           "projectTitle": "I am attending ERA Technical AI Governance Forum",
           "amountUsd": 1100,
+          "monthLabel": "Oct 2026"
+        },
+        {
+          "granteeName": "Eitán Sprejer",
+          "projectTitle": "Running an in-person cohort of BlueDot's Technical AI Safety course in Córdoba, Argentina, with BAISH and AI League for Good, Nov to Dec 2026.",
+          "amountUsd": 3450,
+          "link": "https://www.baish.com.ar/en",
           "monthLabel": "Oct 2026"
         },
         {
@@ -6768,13 +6852,21 @@
         }
       ],
       "stats": {
-        "count": 1401,
-        "totalAmountUsd": 4535317.76,
-        "averageDaysToDecision": 5.039633328364854
+        "count": 1420,
+        "totalAmountUsd": 4595154.76,
+        "averageDaysToDecision": 4.970058933448297
       }
     },
     "career-transition": {
       "grantees": [
+        {
+          "name": "Michael Moses",
+          "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/rec9JMtk2ihlOoJTO/1",
+          "imageKind": "photo",
+          "bio": "Strategy and evaluation specialist in social impact, most recently at Itad.",
+          "grantPlan": "Mapping AI safety organisations' theories of change through empirical research.",
+          "profileUrl": "https://www.linkedin.com/in/michael-moses-a9bb9616/"
+        },
         {
           "name": "Denis Lim",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/reck05Y6NRzvAjdSg/1",
