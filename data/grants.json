@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T23:02:37.158Z",
+  "fetchedAt": "2026-12-16T14:21:04.012Z",
   "source": "https://bluedot.org/api/trpc",
   "types": {
     "rapid": {
@@ -170,12 +170,6 @@
           "projectTitle": "Stress-testing multi-agent deliberation as an oversight mechanism. Does deliberation make AI monitors more reliable?",
           "amountUsd": 1350,
           "link": "https://scholar.google.com.ar/citations?user=jeHmhMkAAAAJ&hl=en",
-          "monthLabel": "Nov 2026"
-        },
-        {
-          "granteeName": "Nick Rui",
-          "projectTitle": "Compute and API credits for our MATS project with Neel Nanda on why emergent misalignment is easy to learn, and whether synthetic document finetuning can keep finetuning narrow.",
-          "amountUsd": 20000,
           "monthLabel": "Nov 2026"
         },
         {
@@ -6852,9 +6846,9 @@
         }
       ],
       "stats": {
-        "count": 1420,
-        "totalAmountUsd": 4595154.76,
-        "averageDaysToDecision": 4.970058933448297
+        "count": 1419,
+        "totalAmountUsd": 4575154.76,
+        "averageDaysToDecision": 4.929742788119913
       }
     },
     "career-transition": {
@@ -7228,8 +7222,8 @@
         }
       ],
       "stats": {
-        "count": 90,
-        "totalAmountUsd": 5898850.6,
+        "count": 91,
+        "totalAmountUsd": 5933850.6,
         "averageDaysToDecision": 12
       }
     }
