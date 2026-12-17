@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T14:21:04.012Z",
+  "fetchedAt": "2026-12-17T09:47:03.310Z",
   "source": "https://bluedot.org/api/trpc",
   "types": {
     "rapid": {
@@ -291,6 +291,13 @@
           "projectTitle": "API and compute costs to red-team AI control monitors in multi-agent coding setups: how much sabotage can an agent hide in subagents the monitor can't fully see?",
           "amountUsd": 650,
           "link": "https://maxtaylor.me/",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Jonathan Hind",
+          "projectTitle": "Travel from North Wales to AI Horizons Forum (12-13 Dec, SF) to user-test Lab Canary with lab staff and evaluators, and meet SF lawyers ahead of our RG-1433 US legal review.",
+          "amountUsd": 2500,
+          "link": "https://labcanary.com/",
           "monthLabel": "Nov 2026"
         },
         {
@@ -6846,9 +6853,9 @@
         }
       ],
       "stats": {
-        "count": 1419,
-        "totalAmountUsd": 4575154.76,
-        "averageDaysToDecision": 4.929742788119913
+        "count": 1420,
+        "totalAmountUsd": 4577654.76,
+        "averageDaysToDecision": 4.9063042869150815
       }
     },
     "career-transition": {
@@ -7128,8 +7135,8 @@
           "name": "Wey Xie",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recl3hzu2B43GGUrI/1",
           "imageKind": "photo",
-          "bio": "Former top-stakes professional poker player.",
-          "grantPlan": "Moving into full-time AI safety research in the UK.",
+          "bio": "Previously cofounder and CEO of Gvision, a real-time solver for poker. Former professional high-stakes poker player and finance at Deutsche Bank. Background in economics and computer science.",
+          "grantPlan": "Applied game theorist now working on AI alignment.",
           "profileUrl": "https://www.linkedin.com/in/weyxie/"
         },
         {
@@ -7222,8 +7229,8 @@
         }
       ],
       "stats": {
-        "count": 91,
-        "totalAmountUsd": 5933850.6,
+        "count": 92,
+        "totalAmountUsd": 5993850.6,
         "averageDaysToDecision": 12
       }
     }
