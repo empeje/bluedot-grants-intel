@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T09:47:03.310Z",
+  "fetchedAt": "2026-12-18T09:34:19.336Z",
   "source": "https://bluedot.org/api/trpc",
   "types": {
     "rapid": {
@@ -426,23 +426,10 @@
           "monthLabel": "Nov 2026"
         },
         {
-          "granteeName": "Emma Krentz, Tom Taylor, Emma Rafkin",
-          "projectTitle": "Compute to continue experiments on decodability of LLM-generated languages",
-          "amountUsd": 4350,
-          "link": "https://www.lesswrong.com/posts/7eJF9p8rnaAAcKbZa/swarmish-what-happens-when-agent-swarms-create-language",
-          "monthLabel": "Nov 2026"
-        },
-        {
           "granteeName": "Tymon Sosnowski",
           "projectTitle": "We will allocate the funds to rent a venue for organizing Poland's first AI Safety Hackathon.",
           "amountUsd": 1500,
           "link": "https://ho-ho-hack.vercel.app/",
-          "monthLabel": "Nov 2026"
-        },
-        {
-          "granteeName": "Matilda",
-          "projectTitle": "Travel to NeurIPS 2026 in Sydney (6–12 Dec) to meet AI researchers and potential hires, and to get feedback on Sonata Labs' method for evaluating alignment failures in realistic deployment scenarios.",
-          "amountUsd": 5000,
           "monthLabel": "Nov 2026"
         },
         {
@@ -637,12 +624,6 @@
           "granteeName": "Hemasai Suhas Kurapati",
           "projectTitle": "Travel support to Berkeley, CA to explore AI safety roles",
           "amountUsd": 1050,
-          "monthLabel": "Nov 2026"
-        },
-        {
-          "granteeName": "Andrew Jin",
-          "projectTitle": "Honesty audit and predictions for model fine-tuning.",
-          "amountUsd": 150,
           "monthLabel": "Nov 2026"
         },
         {
@@ -1246,12 +1227,6 @@
           "monthLabel": "Oct 2026"
         },
         {
-          "granteeName": "Noah Rossi",
-          "projectTitle": "Going to the NeurIPS JUDGe workshop to give an oral presentation on my eval awareness paper",
-          "amountUsd": 2800,
-          "monthLabel": "Oct 2026"
-        },
-        {
           "granteeName": "Theodore Yohalem Shouse",
           "projectTitle": "Going to AI saftey week in Toronto; I'm currently transitioning into a career in AI policy and governance",
           "amountUsd": 750,
@@ -1687,13 +1662,6 @@
           "projectTitle": "Swiss AI Safety Days 2026, a 400 person conference in Zurich to accelerate AI safety careers, and create valuable new connections among professionals and orgs already in AIS.",
           "amountUsd": 12000,
           "link": "https://swissaisafetydays.ch/",
-          "monthLabel": "Oct 2026"
-        },
-        {
-          "granteeName": "Matthew Lee",
-          "projectTitle": "An AI Collusion Hackathon in NYC run by AE Studio, AIAF, Apart Research, Collider, and Poseidon Research, to better understand collusion after the HF attack, and attract AIS talent from finance.",
-          "amountUsd": 5000,
-          "link": "https://apartresearch.com/sprints/ai-collusion-research-sprint-2026-10-23-to-2026-10-25",
           "monthLabel": "Oct 2026"
         },
         {
@@ -6853,9 +6821,9 @@
         }
       ],
       "stats": {
-        "count": 1420,
-        "totalAmountUsd": 4577654.76,
-        "averageDaysToDecision": 4.9063042869150815
+        "count": 1465,
+        "totalAmountUsd": 4658783.76,
+        "averageDaysToDecision": 4.870909090909076
       }
     },
     "career-transition": {
