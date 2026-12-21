@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T09:21:13.522Z",
+  "fetchedAt": "2026-12-21T10:31:59.985Z",
   "source": "https://bluedot.org/api/trpc",
   "types": {
     "rapid": {
@@ -6821,13 +6821,21 @@
         }
       ],
       "stats": {
-        "count": 1472,
-        "totalAmountUsd": 4692283.76,
-        "averageDaysToDecision": 4.772443790149897
+        "count": 1477,
+        "totalAmountUsd": 4713433.76,
+        "averageDaysToDecision": 4.744211086002929
       }
     },
     "career-transition": {
       "grantees": [
+        {
+          "name": "Calum McCutcheon",
+          "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/rec5ek0z0cIhQ1uGZ/1",
+          "imageKind": "photo",
+          "bio": "Former resident doctor at NHS Greater Glasgow and Clyde. MBChB from the University of Glasgow.",
+          "grantPlan": "Doing independent biosecurity research and community building full-time.",
+          "profileUrl": "https://www.linkedin.com/in/cmccutcheon0/"
+        },
         {
           "name": "Michael Moses",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/rec9JMtk2ihlOoJTO/1",
@@ -7197,9 +7205,9 @@
         }
       ],
       "stats": {
-        "count": 92,
-        "totalAmountUsd": 6032100.6,
-        "averageDaysToDecision": 12
+        "count": 93,
+        "totalAmountUsd": 6062100.6,
+        "averageDaysToDecision": 13
       }
     }
   }
