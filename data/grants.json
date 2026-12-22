@@ -1,13 +1,76 @@
 {
-  "fetchedAt": "2026-12-21T10:31:59.985Z",
+  "fetchedAt": "2026-12-22T10:11:01.239Z",
   "source": "https://bluedot.org/api/trpc",
   "types": {
     "rapid": {
       "grants": [
         {
+          "granteeName": "Daniyaal Anawar",
+          "projectTitle": "Getting my AIS-pilled friends to SF to intro them to field and get them working on comms",
+          "amountUsd": 4300,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Garrett Xu",
+          "projectTitle": "Travel to Paris to present an accepted paper on how frontier AI safety laws apply to Chinese AI developers, as an oral and a poster, at IASEAI'27 (Feb 9-12, 2027)",
+          "amountUsd": 4300,
+          "link": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6106566",
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Eric Zhou",
+          "projectTitle": "Travel and room to visit Constellation, Berkeley to learn and continue exploring interp & control directions.",
+          "amountUsd": 2000,
+          "link": "https://ericzhou12.github.io/",
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Timothy Moy",
+          "projectTitle": "To attend week two of Cambridge Alignment Theory's WHISKERS intensive on theoretical AI alignment.",
+          "amountUsd": 300,
+          "monthLabel": "Dec 2026"
+        },
+        {
           "granteeName": "Safwan Elhaj-Houssen",
           "projectTitle": "To book flight + rent (before it gets really expensive) for the Iliad intensive (since their grant is only paid a few days before program start)",
           "amountUsd": 2150,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Mathieu Demarets",
+          "projectTitle": "Bridging fund to start the high-traction research despite fiscal sponsor delay.",
+          "amountUsd": 2900,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Alex Wells",
+          "projectTitle": "Compute and a 4-week stipend to test the quality and honesty of AI agents making trade deals, and test whether pressure affects LLM trade judgement using the Catan game environment.",
+          "amountUsd": 4500,
+          "link": "https://alexanderwells2.substack.com/",
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Ahmed Idris",
+          "projectTitle": "LLM judge API and Cloud GPU costs for BlueDot project sprint (I'm at the point where I need to use larger models and API credits)",
+          "amountUsd": 500,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Marina Fuster",
+          "projectTitle": "Reproduction and interpretability study on model access control architecture (GRAM)",
+          "amountUsd": 400,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Irene Berezin",
+          "projectTitle": "Funding for donuts and cookies for the UBC AI alignment reading group",
+          "amountUsd": 150,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Ash Cortez",
+          "projectTitle": "Funding an eval on how models behave when it can be inferred they are being observed.",
+          "amountUsd": 300,
           "monthLabel": "Dec 2026"
         },
         {
@@ -18,9 +81,49 @@
           "monthLabel": "Dec 2026"
         },
         {
+          "granteeName": "Jules Desai & Nikhil Khatri",
+          "projectTitle": "Stipend + compute for AI safety project on “Lone–Wolf Prompts”, so two technical AI researchers can produce an AI safety paper; and orient a career transition to AI safety",
+          "amountUsd": 8000,
+          "monthLabel": "Dec 2026"
+        },
+        {
           "granteeName": "Yelarys Yertaiuly",
           "projectTitle": "Travel costs to attend ARBOx5, OAISI's alignment research bootcamp in Oxford (4–15 Jan 2027)",
           "amountUsd": 1300,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Margaret von Ebers",
+          "projectTitle": "Personal stipend while I finish a project meant to be my transition into AI safety research full-time.",
+          "amountUsd": 5470,
+          "link": "https://manifund.org/projects/many-members-one-body",
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Bennett Bishop",
+          "projectTitle": "Pilot experiments for AI Control protocol, attempting to capitalize on context coordination challenges in LinuxArena",
+          "amountUsd": 400,
+          "link": "https://bennettjamesbishop.com/#/research/contextual-discontinuity",
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Ignacio Roldan Fernandez",
+          "projectTitle": "Extending an honesty benchmark (MASK) robustness experiments to more models and samples",
+          "amountUsd": 300,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Noga Aharony",
+          "projectTitle": "Extending my EAG San Francisco trip to Austin to speak at the AI, Genomics and Biosecurity conference at UT Austin (22–23 Mar 2027) on evaluating biological AI models.",
+          "amountUsd": 1050,
+          "link": "https://noga.science/",
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Noga Aharony",
+          "projectTitle": "Travel from Israel to EA Global: San Francisco (19–21 Mar 2027) to meet AI labs, funders and evaluators for my organization evaluating biological AI models.",
+          "amountUsd": 2500,
+          "link": "https://noga.science/",
           "monthLabel": "Dec 2026"
         },
         {
@@ -30,10 +133,62 @@
           "monthLabel": "Dec 2026"
         },
         {
+          "granteeName": "Justin Graham",
+          "projectTitle": "Travel to the bay for networking and job fit testing for a pivot to AI safety by a successful GHD founder.",
+          "amountUsd": 4300,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Mahi Pasarkar",
+          "projectTitle": "Testing if Self-Other Overlap finetuning causes LLMs to be less willing to harm users to relieve an internal pain-like state",
+          "amountUsd": 4500,
+          "monthLabel": "Dec 2026"
+        },
+        {
           "granteeName": "Catherine Xu",
           "projectTitle": "Resources to learn more about safety.",
           "amountUsd": 4300,
           "link": "https://cathiexu.com/",
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Muberra Ozmen",
+          "projectTitle": "Conference registration to present WIP paper on adversarial intent detection using geometric profile of conversation trajectory and cost of follow up experiments.",
+          "amountUsd": 600,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Emerson Rising",
+          "projectTitle": "(Double Submit with Ryan Shen) Coffee & operational funds to pilot a street-interview series documenting what college students think about AI and their futures, starting at Rice and Middlebury.",
+          "amountUsd": 300,
+          "link": "https://www.instagram.com/coffeechatfilm/",
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Yunika Bajracharya",
+          "projectTitle": "API credits to test whether panels of LLM-simulated experts can reliably estimate how well alignment techniques reduce different failure modes.",
+          "amountUsd": 1300,
+          "link": "https://github.com/Yunika-Bajracharya/Alignment_Failure_Risk_Elicitation",
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Pamela Alejandra Bustamante Faúndez",
+          "projectTitle": "Accommodation in Valparaíso to attend LACONEU 2027; an international computational neuroscience & AI summer school, to build skills for AI safety research and field-building in Latin America.",
+          "amountUsd": 500,
+          "link": "https://chais.cl/sobre-nosotros",
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Julius Grosserode",
+          "projectTitle": "AI Safety meetups",
+          "amountUsd": 200,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Ryan Shen",
+          "projectTitle": "Camera, audio and software to pilot a street-interview series documenting what college students think about AI and their futures, starting at Rice and Middlebury.",
+          "amountUsd": 850,
+          "link": "https://www.instagram.com/coffeechatfilm/",
           "monthLabel": "Dec 2026"
         },
         {
@@ -54,6 +209,12 @@
           "projectTitle": "Travel support to the AI Horizons Forum and a week of in-person meetings in the Bay Area",
           "amountUsd": 1100,
           "link": "https://www.linkedin.com/in/david-bravo-comas/",
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Adil Soubki",
+          "projectTitle": "I was invited, based on my recent research, to the upcoming Reinforcement Learning Dynamics workshop by Apollo Research and would need funding for travel to attend.",
+          "amountUsd": 1100,
           "monthLabel": "Dec 2026"
         },
         {
@@ -95,9 +256,42 @@
           "monthLabel": "Dec 2026"
         },
         {
+          "granteeName": "Jared Stanley",
+          "projectTitle": "I need a small amount of funding to create the AI Safety Colorado non-profit, host meetups, pay for hosting fees, etc.",
+          "amountUsd": 1000,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Frank Yang",
+          "projectTitle": "I’m investigating the required conditions for gradient routing to effectively reduce reward hacking, and I’m requesting funding for GPU compute to run larger experiments.",
+          "amountUsd": 400,
+          "link": "https://www.lesswrong.com/users/yfrank792/",
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Aidan Taha",
+          "projectTitle": "PwshArena: PowerShell AI control benchmark and third-party Control Tower setting",
+          "amountUsd": 750,
+          "monthLabel": "Dec 2026"
+        },
+        {
           "granteeName": "Lydia Nottingham",
           "projectTitle": "Forward Pass Institute - Event Support",
           "amountUsd": 20000,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Archana Vaidheeswaran",
+          "projectTitle": "Dinner for a free, informal AI safety dinner for about 40 engineers and researchers at NeurIPS 2026 in Paris, where no other safety community event is planned.",
+          "amountUsd": 1400,
+          "link": "https://lu.ma/ethriy47",
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Matthew Forster",
+          "projectTitle": "AI Safety Founders' Summit travel costs for myself and my cofounder, Athena Gundry",
+          "amountUsd": 1600,
+          "link": "https://pascalsblazer.substack.com/p/ai-safety-post-series",
           "monthLabel": "Dec 2026"
         },
         {
@@ -127,6 +321,13 @@
           "monthLabel": "Nov 2026"
         },
         {
+          "granteeName": "Sam Baker",
+          "projectTitle": "Creating an open benchmark for early indicators of safety erosion during fine-tuning.",
+          "amountUsd": 1000,
+          "link": "https://uk.linkedin.com/in/samjbaker6",
+          "monthLabel": "Nov 2026"
+        },
+        {
           "granteeName": "Taras Kutsyk",
           "projectTitle": "Cloud GPU time to test inference- and training-time measures that keep AI agents from taking harmful shortcuts.",
           "amountUsd": 3000,
@@ -137,6 +338,13 @@
           "granteeName": "Lachlan Ewart",
           "projectTitle": "More compute for the Mercial Research Fellowship",
           "amountUsd": 2000,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Niamh McCombe",
+          "projectTitle": "I am requesting funding for one month Google AI Ultra subscription (for Colab and Gemini API credits) and for Runpod GPU rental.",
+          "amountUsd": 150,
+          "link": "https://glassnest.ai/research/rl-situations/",
           "monthLabel": "Nov 2026"
         },
         {
@@ -166,10 +374,34 @@
           "monthLabel": "Nov 2026"
         },
         {
+          "granteeName": "Harris Abdul Majid",
+          "projectTitle": "Compute and API credits to scale up a study on how hidden traits transfer between models during distillation.",
+          "amountUsd": 500,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Julian Szereszewski",
+          "projectTitle": "Adding the results needed to an existing Subliminal Learning experiment in order to publish it as a paper",
+          "amountUsd": 800,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Mark Lovett",
+          "projectTitle": "To travel to Paris to present my AI safety research at AI4Good and FAST during the Neurips",
+          "amountUsd": 1650,
+          "monthLabel": "Nov 2026"
+        },
+        {
           "granteeName": "Federico Barrera-Lemarchand",
           "projectTitle": "Stress-testing multi-agent deliberation as an oversight mechanism. Does deliberation make AI monitors more reliable?",
           "amountUsd": 1350,
           "link": "https://scholar.google.com.ar/citations?user=jeHmhMkAAAAJ&hl=en",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Nick Rui",
+          "projectTitle": "Compute and API credits for our MATS project with Neel Nanda on why emergent misalignment is easy to learn, and whether synthetic document finetuning can keep finetuning narrow.",
+          "amountUsd": 20000,
           "monthLabel": "Nov 2026"
         },
         {
@@ -193,6 +425,12 @@
           "monthLabel": "Nov 2026"
         },
         {
+          "granteeName": "Justin McClain",
+          "projectTitle": "Registration to the 2026 World Biosecurity Congress (UPDATED)",
+          "amountUsd": 795,
+          "monthLabel": "Nov 2026"
+        },
+        {
           "granteeName": "James Sykes",
           "projectTitle": "Compute to support a research project I’m facilitating on Multi-Agent Situational Awareness.",
           "amountUsd": 1000,
@@ -200,9 +438,36 @@
           "monthLabel": "Nov 2026"
         },
         {
+          "granteeName": "Alisher Yeginbayev",
+          "projectTitle": "GPU compute to complete ARENA's mechanistic interpretability track, including the large-model chapters like function vectors on GPT-J",
+          "amountUsd": 150,
+          "link": "https://yeginbay.com/",
+          "monthLabel": "Nov 2026"
+        },
+        {
           "granteeName": "Esben Kran",
           "projectTitle": "Compute for a study co-led with Tanya Bas: Do LLMs inherit misperceptions from training data and are we able to attribute the misperceptions to pre- and post-training? ACL 2027 paper.",
           "amountUsd": 4200,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Vincent Tran",
+          "projectTitle": "Travel to RESI Opening Workshop",
+          "amountUsd": 400,
+          "link": "https://resi.org/workshops/safe-by-design-superintelligence/",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Crystal Zhang",
+          "projectTitle": "Funding to attend the Coevolution Conference.",
+          "amountUsd": 700,
+          "link": "https://crystallinzhang.github.io/",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Jeffrey Vancil",
+          "projectTitle": "Claude Pro for Policy and Legal Research",
+          "amountUsd": 200,
           "monthLabel": "Nov 2026"
         },
         {
@@ -240,6 +505,12 @@
           "monthLabel": "Nov 2026"
         },
         {
+          "granteeName": "Joan Velja",
+          "projectTitle": "Travel from Oxford to the AI Horizons Forum to discuss my AI debate research and explore collaborations with Bay Area safety teams.",
+          "amountUsd": 2850,
+          "monthLabel": "Nov 2026"
+        },
+        {
           "granteeName": "Nikolai Reinke",
           "projectTitle": "Meaningfully increasing size and quality of the first event in Hamburg targeted at building a local community for AI risk and showing people (especially students) pathways into AI safety and advocacy",
           "amountUsd": 1650,
@@ -254,9 +525,30 @@
           "monthLabel": "Nov 2026"
         },
         {
+          "granteeName": "Ting-Yu Lin",
+          "projectTitle": "API credits for our TARA project, testing whether weaker AI monitors can catch frontier models hiding messages in images.",
+          "amountUsd": 250,
+          "link": "https://www.taraprogram.org/",
+          "monthLabel": "Nov 2026"
+        },
+        {
           "granteeName": "Jinho Heo",
           "projectTitle": "I need computing resources for my experiment.",
           "amountUsd": 2800,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Henry Wong",
+          "projectTitle": "Hardware testing for secure architecture design on benchtop DNA synthesizers",
+          "amountUsd": 20000,
+          "link": "https://henrycwong.com/",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Antonia Fichtbauer",
+          "projectTitle": "The AI Safety Observatory is a literature review hub - I need API credits to classify the full 100K article database and pay experts for peer reviewing the first 2 briefings.",
+          "amountUsd": 750,
+          "link": "https://aisafetyobservatory.com/",
           "monthLabel": "Nov 2026"
         },
         {
@@ -332,6 +624,19 @@
           "projectTitle": "I'm going to NeurIPS in Atlanta to present my poster at the JUDGe workshop and to meet people in AI safety before I graduate in December.",
           "amountUsd": 1615,
           "link": "https://openreview.net/forum?id=j1kTaqzHmD&referrer=%5Bthe%20profile%20of%20Sripad%20Karne%5D(%2Fprofile%3Fid%3D~Sripad_Karne1)",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Abdul Musthakin",
+          "projectTitle": "Compute costs for project determining exactly when an audit of small groups of agents in a swarm can be used to audit the entire swarm",
+          "amountUsd": 300,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "David Sanchez Garcia",
+          "projectTitle": "Accommodation and incidentals in Berkeley after the AI Horizons Forum to test my Taiwan verification project",
+          "amountUsd": 1000,
+          "link": "https://www.linkedin.com/in/david-sanchez-garcia/",
           "monthLabel": "Nov 2026"
         },
         {
@@ -469,6 +774,12 @@
           "granteeName": "Louis Sloot",
           "projectTitle": "Compute for technical AIS research.",
           "amountUsd": 2000,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Suraj Ranganath",
+          "projectTitle": "Compute to turn SwarmPot, my env for testing whether defender agents swarms can use honeypots to deceive attacker agent swarms, into a full research study that others in the community can build on.",
+          "amountUsd": 500,
           "monthLabel": "Nov 2026"
         },
         {
@@ -6821,13 +7132,21 @@
         }
       ],
       "stats": {
-        "count": 1477,
-        "totalAmountUsd": 4713433.76,
-        "averageDaysToDecision": 4.744211086002929
+        "count": 1481,
+        "totalAmountUsd": 4745333.76,
+        "averageDaysToDecision": 4.708869267264106
       }
     },
     "career-transition": {
       "grantees": [
+        {
+          "name": "Jacob Shkrob",
+          "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/recnGMLi32cp8lsie/1",
+          "imageKind": "photo",
+          "bio": "PhD student at NYU's Courant Institute, researching probability, combinatorics and statistics.",
+          "grantPlan": "Moving into research on the mathematics of AI safety and alignment.",
+          "profileUrl": "https://shkroby.github.io/"
+        },
         {
           "name": "Calum McCutcheon",
           "imageUrl": "https://web.miniextensions.com/api/public-attachments/jZlS5j5td2fkKt60ynaJ/rec5ek0z0cIhQ1uGZ/1",
