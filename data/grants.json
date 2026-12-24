@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T09:56:56.377Z",
+  "fetchedAt": "2026-12-24T10:19:41.738Z",
   "source": "https://bluedot.org/api/trpc",
   "types": {
     "rapid": {
@@ -1208,6 +1208,13 @@
           "projectTitle": "Drinks and snacks for our next Safe&Ethical AI Vienna meetup",
           "amountUsd": 150,
           "link": "https://luma.com/user/safe_ai_vienna",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Osmani Redondo",
+          "projectTitle": "We are seeking to fund essential software tools that our teams needs to keep our work organized, broadcast our seminars across different platforms and improve the follow-up system we have for atendees",
+          "amountUsd": 300,
+          "link": "https://aisafety.es/",
           "monthLabel": "Nov 2026"
         },
         {
@@ -7158,9 +7165,9 @@
         }
       ],
       "stats": {
-        "count": 1485,
-        "totalAmountUsd": 4810683.76,
-        "averageDaysToDecision": 4.6720553669365374
+        "count": 1486,
+        "totalAmountUsd": 4811883.76,
+        "averageDaysToDecision": 4.673937972374251
       }
     },
     "career-transition": {
@@ -7550,8 +7557,8 @@
         }
       ],
       "stats": {
-        "count": 93,
-        "totalAmountUsd": 6062100.6,
+        "count": 94,
+        "totalAmountUsd": 6317100.6,
         "averageDaysToDecision": 13
       }
     }
