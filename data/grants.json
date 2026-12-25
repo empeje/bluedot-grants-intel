@@ -1,9 +1,16 @@
 {
-  "fetchedAt": "2026-12-24T10:19:41.738Z",
+  "fetchedAt": "2026-12-25T10:28:59.362Z",
   "source": "https://bluedot.org/api/trpc",
   "types": {
     "rapid": {
       "grants": [
+        {
+          "granteeName": "Brett Jacob Bricker",
+          "projectTitle": "Travel + Housing for a week at consetellation",
+          "amountUsd": 1200,
+          "link": "https://coms.ku.edu/people/brett-bricker",
+          "monthLabel": "Dec 2026"
+        },
         {
           "granteeName": "Daniyaal Anawar",
           "projectTitle": "Getting my AIS-pilled friends to SF to intro them to field and get them working on comms",
@@ -28,6 +35,12 @@
           "granteeName": "Timothy Moy",
           "projectTitle": "To attend week two of Cambridge Alignment Theory's WHISKERS intensive on theoretical AI alignment.",
           "amountUsd": 300,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "David (Daohong) Liu",
+          "projectTitle": "AI subscription for myself to use on several projects and general upskilling for 6 months",
+          "amountUsd": 1400,
           "monthLabel": "Dec 2026"
         },
         {
@@ -84,6 +97,13 @@
           "granteeName": "Jules Desai & Nikhil Khatri",
           "projectTitle": "Stipend + compute for AI safety project on “Lone–Wolf Prompts”, so two technical AI researchers can produce an AI safety paper; and orient a career transition to AI safety",
           "amountUsd": 8000,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Ruben Kidde",
+          "projectTitle": "Investigating where Denmark could have outsized impact on reducing catastrophic AI risk. Where do our strengths relate to improvements or resilience? What can we add that’d otherwise be missing?",
+          "amountUsd": 20000,
+          "link": "https://www.linkedin.com/in/rubenkidde/",
           "monthLabel": "Dec 2026"
         },
         {
@@ -151,6 +171,13 @@
           "monthLabel": "Dec 2026"
         },
         {
+          "granteeName": "Aleksandra Kornienko",
+          "projectTitle": "Safe&Ethical AI Vienna meetup drinks and swag",
+          "amountUsd": 300,
+          "link": "https://luma.com/user/safe_ai_vienna",
+          "monthLabel": "Dec 2026"
+        },
+        {
           "granteeName": "Catherine Xu",
           "projectTitle": "Resources to learn more about safety.",
           "amountUsd": 4300,
@@ -171,6 +198,12 @@
           "monthLabel": "Dec 2026"
         },
         {
+          "granteeName": "Sohaib Imran",
+          "projectTitle": "I'm requesting 3 months of compute to continue woking with 2 of my SPAR mentees on model organism faithfulness.",
+          "amountUsd": 14000,
+          "monthLabel": "Dec 2026"
+        },
+        {
           "granteeName": "Yunika Bajracharya",
           "projectTitle": "API credits to test whether panels of LLM-simulated experts can reliably estimate how well alignment techniques reduce different failure modes.",
           "amountUsd": 1300,
@@ -182,6 +215,13 @@
           "projectTitle": "Accommodation in Valparaíso to attend LACONEU 2027; an international computational neuroscience & AI summer school, to build skills for AI safety research and field-building in Latin America.",
           "amountUsd": 500,
           "link": "https://chais.cl/sobre-nosotros",
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Roland Pihlakas, Lenz Dagohoy",
+          "projectTitle": "Investigating why LLM agents fall into runaway and escalating failure modes in long-horizon interactions, and testing mitigations against them",
+          "amountUsd": 5000,
+          "link": "https://threelaws.net/",
           "monthLabel": "Dec 2026"
         },
         {
@@ -301,6 +341,12 @@
           "monthLabel": "Dec 2026"
         },
         {
+          "granteeName": "Sophia Lin",
+          "projectTitle": "Travel and admission to the AI Safety Career Fair & Founders Summit in San Francisco to pursue technical AI safety roles and research collaborations.",
+          "amountUsd": 1000,
+          "monthLabel": "Dec 2026"
+        },
+        {
           "granteeName": "Diego Müller",
           "projectTitle": "3 months of full-time funding to build the Munich AI Safety Student Initiative and run compute verification research, plus GPU compute and API credits for experiments",
           "amountUsd": 5550,
@@ -358,6 +404,13 @@
           "projectTitle": "Cloud GPU and API credits to RL-train Thinking Machines' open variable-loop model to control its chain of thought, then measure how this changes with loop count.",
           "amountUsd": 1200,
           "link": "https://kbwal.github.io/",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "John Lopez",
+          "projectTitle": "To complete post-production on a fiction film that raises awareness about the risks of AI agent swarms manipulating human beings to engineer human disempowerment..",
+          "amountUsd": 20000,
+          "link": "https://www.imdb.com/name/nm1184198/",
           "monthLabel": "Nov 2026"
         },
         {
@@ -7165,9 +7218,9 @@
         }
       ],
       "stats": {
-        "count": 1486,
-        "totalAmountUsd": 4811883.76,
-        "averageDaysToDecision": 4.673937972374251
+        "count": 1498,
+        "totalAmountUsd": 4923333.76,
+        "averageDaysToDecision": 4.654162890068628
       }
     },
     "career-transition": {
@@ -7557,8 +7610,8 @@
         }
       ],
       "stats": {
-        "count": 94,
-        "totalAmountUsd": 6317100.6,
+        "count": 95,
+        "totalAmountUsd": 6387100.6,
         "averageDaysToDecision": 13
       }
     }
