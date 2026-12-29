@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T11:27:08.489Z",
+  "fetchedAt": "2026-12-29T10:56:25.144Z",
   "source": "https://bluedot.org/api/trpc",
   "types": {
     "rapid": {
@@ -12,9 +12,60 @@
           "monthLabel": "Dec 2026"
         },
         {
+          "granteeName": "Yona Sperling-Milner",
+          "projectTitle": "Flying to SF for a week to talk to AI safety people about going into it/getting the vibes",
+          "amountUsd": 2500,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Begüm Balat",
+          "projectTitle": "Bay Area trip: research directions, talent scouting and generalist roles for MAISSI.",
+          "amountUsd": 1536,
+          "link": "https://www.linkedin.com/in/beguem-balat/",
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Cameron Pattison",
+          "projectTitle": "Applying to fund two weeks stay in Berkeley and flights from and to Nashville (I am a remote MATS fellow, looking for ways to fund visits while I'm in the program).",
+          "amountUsd": 1500,
+          "link": "https://campattison.github.io/bio/index.html",
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Kevin Wu",
+          "projectTitle": "Time and compute over the next month or so to identify and help the AI safety field answer the critical policy decisions of why, what, and how the United States should pace the frontier",
+          "amountUsd": 3050,
+          "monthLabel": "Dec 2026"
+        },
+        {
           "granteeName": "Daniyaal Anawar",
           "projectTitle": "Travel to San Francisco for a short-form AI safety communications project",
           "amountUsd": 4300,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Michael Ofengenden",
+          "projectTitle": "Transition funding for compute between MATS extension and launching Hillproof, an AI safety org, to test whether AI auditors catch incidents and failure modes in automated AI R&D.",
+          "amountUsd": 17000,
+          "link": "https://hillproof.com/",
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Lucas Irwin",
+          "projectTitle": "Travel",
+          "amountUsd": 1500,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Genevieve Shea",
+          "projectTitle": "A professional exchange for foreign policy, international development, and national security professionals working or pivoting to AI safety.",
+          "amountUsd": 1500,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Charlotte Burnett",
+          "projectTitle": "Funding for 2 months of my time to write evidence to a UK parliamentary committee and then a longer public piece on who should settle disputes over the redaction of independent AI evaluator reports.",
+          "amountUsd": 3000,
           "monthLabel": "Dec 2026"
         },
         {
@@ -29,6 +80,13 @@
           "projectTitle": "Visit to Constellation for AI interpretability and control research",
           "amountUsd": 2000,
           "link": "https://ericzhou12.github.io/",
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "David Hyland",
+          "projectTitle": "API credits to run experiments to understand collective agency and altruistic behaviour in agent swarms",
+          "amountUsd": 3000,
+          "link": "https://www.cs.ox.ac.uk/people/david.hyland/",
           "monthLabel": "Dec 2026"
         },
         {
@@ -442,6 +500,13 @@
           "granteeName": "Julian Szereszewski",
           "projectTitle": "Completing experiments for a paper on subliminal learning",
           "amountUsd": 800,
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Michelle Bruno Hernández",
+          "projectTitle": "Publishing research on pathogen data governance and evaluating biological AI capabilities to inform biosecurity policy and safeguards",
+          "amountUsd": 17250,
+          "link": "https://michellebruno.io/",
           "monthLabel": "Nov 2026"
         },
         {
@@ -7218,9 +7283,9 @@
         }
       ],
       "stats": {
-        "count": 1503,
-        "totalAmountUsd": 4935369.76,
-        "averageDaysToDecision": 4.642029358743241
+        "count": 1508,
+        "totalAmountUsd": 4976919.76,
+        "averageDaysToDecision": 4.6087326808186155
       }
     },
     "career-transition": {
