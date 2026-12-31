@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T10:42:52.001Z",
+  "fetchedAt": "2026-12-31T10:52:28.943Z",
   "source": "https://bluedot.org/api/trpc",
   "types": {
     "rapid": {
@@ -29,6 +29,13 @@
           "projectTitle": "Applying to fund two weeks stay in Berkeley and flights from and to Nashville (I am a remote MATS fellow, looking for ways to fund visits while I'm in the program).",
           "amountUsd": 1500,
           "link": "https://campattison.github.io/bio/index.html",
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "George Zhaoqi Li",
+          "projectTitle": "Understanding latent reasoning in looped and recurrent transformers.",
+          "amountUsd": 5200,
+          "link": "https://gzli929.github.io/",
           "monthLabel": "Dec 2026"
         },
         {
@@ -286,6 +293,13 @@
           "granteeName": "Julius Grosserode",
           "projectTitle": "Refreshments for AI Safety Hannover meetups",
           "amountUsd": 200,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Stephen Fowler",
+          "projectTitle": "Compute and salary for 3 experienced AI Safety engineers to rapidly build GPU telemetry monitoring orchestration software",
+          "amountUsd": 17250,
+          "link": "https://github.com/spephton/cv-research-infra",
           "monthLabel": "Dec 2026"
         },
         {
@@ -7283,9 +7297,9 @@
         }
       ],
       "stats": {
-        "count": 1512,
-        "totalAmountUsd": 5207869.76,
-        "averageDaysToDecision": 4.611423125794161
+        "count": 1517,
+        "totalAmountUsd": 5226369.76,
+        "averageDaysToDecision": 4.595316392625817
       }
     },
     "career-transition": {
@@ -7675,8 +7689,8 @@
         }
       ],
       "stats": {
-        "count": 98,
-        "totalAmountUsd": 6542850.6,
+        "count": 99,
+        "totalAmountUsd": 6516850.6,
         "averageDaysToDecision": 12
       }
     }
