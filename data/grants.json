@@ -1,9 +1,48 @@
 {
-  "fetchedAt": "2026-12-31T10:52:28.943Z",
+  "fetchedAt": "2027-01-01T11:01:30.367Z",
   "source": "https://bluedot.org/api/trpc",
   "types": {
     "rapid": {
       "grants": [
+        {
+          "granteeName": "Tsogt-Ochir Enkhbayar",
+          "projectTitle": "No access to MAIA's compute providers as BAIST researcher, but collaborating with Ionel Chiosa (MAIA exec) on Universal Semantic Tunnelling + Expenses to stay near Constellation after T-minus Bootcamp",
+          "amountUsd": 3000,
+          "link": "https://x.com/IonelChiosa/status/2131072627229835641",
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Micah Zarin",
+          "projectTitle": "noah birnbaum wants me to go to san fransisco to do ea and AIS networking @ constellation",
+          "amountUsd": 1500,
+          "link": "https://youtube.com/@micahzarin",
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Vanessa Huang",
+          "projectTitle": "Travel to SF/Berkeley to explore best fieldbuilding initiatives",
+          "amountUsd": 4000,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Daniel Cermann",
+          "projectTitle": "I am requesting funding for compute that I need for a successful career transition into AI Safety research, specifically on multi-agent monitoring",
+          "amountUsd": 1800,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Desiree Cho",
+          "projectTitle": "AAAI-27 Conference - Special Track on AI Alignment",
+          "amountUsd": 4543,
+          "link": "https://arxiv.org/abs/2607.26654",
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Ethan Glenn",
+          "projectTitle": "Research on whether AI models can perform steganography, with and without a agreed upon scheme; a model encodes a message, sends it to a receiver model, a monitor attempts to decode the message.",
+          "amountUsd": 700,
+          "monthLabel": "Dec 2026"
+        },
         {
           "granteeName": "Brett Jacob Bricker",
           "projectTitle": "Travel and housing for a week at Constellation in Berkeley",
@@ -221,6 +260,12 @@
           "granteeName": "Pieter Barkema",
           "projectTitle": "Does asking a language model if it’s being evaluated change the results?",
           "amountUsd": 2200,
+          "monthLabel": "Dec 2026"
+        },
+        {
+          "granteeName": "Leakhena An",
+          "projectTitle": "I'm requesting funding to pay for my return flight tickets and local public transport to attend the AI Horizons Forum in San Francisco on 12–13 December (I’ve just got confirmed for a spot).",
+          "amountUsd": 2220,
           "monthLabel": "Dec 2026"
         },
         {
@@ -1484,6 +1529,12 @@
           "projectTitle": "Extending Neuron Lens to study how model scale affects neuron interpretability",
           "amountUsd": 4200,
           "link": "https://neuron-lens.com/",
+          "monthLabel": "Nov 2026"
+        },
+        {
+          "granteeName": "Twm Stone",
+          "projectTitle": "A startup to secure the code and digital systems running critical national infrastructure",
+          "amountUsd": 2000,
           "monthLabel": "Nov 2026"
         },
         {
@@ -7297,9 +7348,9 @@
         }
       ],
       "stats": {
-        "count": 1517,
-        "totalAmountUsd": 5226369.76,
-        "averageDaysToDecision": 4.595316392625817
+        "count": 1523,
+        "totalAmountUsd": 5237132.76,
+        "averageDaysToDecision": 4.565841765207862
       }
     },
     "career-transition": {
